@@ -14,3 +14,5 @@ Motion (inspired by opalapp.com, kept to two moments):
 - One dark statement section after the hero; its words light up as you scroll. Edit the text in Pages CMS (Statement section). The contact band is the only other dark section, in the same near-black.
 - Project cards rise in once, lightly staggered. No other scroll animations, counters, marquees or carousels.
 - The header is a floating rounded bar.
+
+- Buttons may carry one Lucide icon (1.75 stroke, 18px) before the label. No other icon sets.
