@@ -2,32 +2,42 @@
   "en": {
     "headline": "Health informatics and data analyst with a clinical background",
     "bio": "Former respiratory therapist and VP of Respiratory Care in Saudi Arabia's Ministry of Defense hospitals. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working in Python, SQL and Tableau.",
+    "status": "Open to health data and informatics roles in the US and Saudi Arabia",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI",
+      "University of Michigan MHI + MSI",
+      "Python · SQL · Tableau"
+    ],
     "photoAlt": "Portrait of Mousa Alhazmi",
     "sections": [
       {
-        "type": "projects",
         "heading": "Projects",
         "count": 3,
         "featuredOnly": true,
-        "showAllLink": true
+        "showAllLink": true,
+        "type": "projects"
       },
       {
-        "type": "list",
         "heading": "Experience",
         "anchor": "experience",
+        "layout": "timeline",
         "items": [
           {
             "date": "May 2026 – Now",
             "title": "Research Assistant, Data Analyst",
             "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
-            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck."
+            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck.",
+            "link": "https://cheps.engin.umich.edu/current-projects/"
           },
           {
             "date": "Jan 2026 – Now",
             "title": "Clinical Product Lead",
             "subtitle": "Hippo Tech, Ann Arbor",
             "text": "Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback and usability testing.",
-            "link": "/projects/hippo-clinical-dashboard/"
+            "link": "/projects/hippo-clinical-dashboard/",
+            "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
           {
             "date": "May 2021 – Aug 2025",
@@ -36,12 +46,12 @@
             "text": "- As VP of Respiratory Care, led CBAHI-aligned quality projects that improved accreditation scores 15% and cut documentation time 30%.\n- Cerner EHR super-user, training staff across adult critical care and PICU."
           }
         ],
-        "layout": "timeline"
+        "type": "list"
       },
       {
-        "type": "list",
         "heading": "Leadership and contributions",
         "anchor": "contributions",
+        "layout": "cards",
         "items": [
           {
             "date": "Jul 2026 – Now",
@@ -74,12 +84,12 @@
             "text": "Designed and delivered PMBOK-aligned training to 40+ healthcare leaders, improving trainee project success rates by 25%."
           }
         ],
-        "layout": "cards"
+        "type": "list"
       },
       {
-        "type": "list",
         "heading": "Education and certifications",
         "anchor": "education",
+        "layout": "cards",
         "items": [
           {
             "date": "Expected May 2028",
@@ -98,34 +108,34 @@
             "subtitle": "PMP (PMI, 2023) · PMI-CPMAI (PMI, 2026) · RRT (SCFHS, 2019) · RRT-NPS (NBRC, 2020)"
           }
         ],
-        "layout": "cards"
+        "type": "list"
       }
-    ],
-    "status": "Open to health data and informatics roles in the US and Saudi Arabia",
-    "highlights": [
-      "RRT-NPS",
-      "PMP",
-      "PMI-CPMAI",
-      "University of Michigan MHI + MSI",
-      "Python · SQL · Tableau"
     ]
   },
   "ar": {
     "headline": "محلل بيانات ومعلوماتية صحية بخلفية سريرية",
     "bio": "أخصائي علاج تنفسي سابق ونائب رئيس قسم الرعاية التنفسية في مستشفيات وزارة الدفاع بالمملكة العربية السعودية. أدرس حاليًا ماجستيرًا مزدوجًا في المعلوماتية الصحية وتحليل البيانات بجامعة ميشيغان، وأعمل بأدوات مثل Python و SQL و Tableau.",
+    "status": "متاح لفرص البيانات والمعلوماتية الصحية في أمريكا والسعودية",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI",
+      "ماجستير جامعة ميشيغان",
+      "Python · SQL · Tableau"
+    ],
     "photoAlt": "صورة شخصية لموسى الحازمي",
     "sections": [
       {
-        "type": "projects",
         "heading": "المشاريع",
         "count": 3,
         "featuredOnly": true,
-        "showAllLink": true
+        "showAllLink": true,
+        "type": "projects"
       },
       {
-        "type": "list",
         "heading": "الخبرات",
         "anchor": "experience",
+        "layout": "timeline",
         "items": [
           {
             "date": "مايو 2026 – الآن",
@@ -147,12 +157,12 @@
             "text": "- بصفتي نائب رئيس قسم الرعاية التنفسية، قدت مشاريع جودة متوافقة مع معايير سباهي رفعت درجات الاعتماد 15% وخفّضت وقت التوثيق 30%.\n- مستخدم خبير لنظام Cerner، ودرّبت الكوادر في العناية المركزة للكبار والأطفال."
           }
         ],
-        "layout": "timeline"
+        "type": "list"
       },
       {
-        "type": "list",
         "heading": "القيادة والمساهمات",
         "anchor": "contributions",
+        "layout": "cards",
         "items": [
           {
             "date": "يوليو 2026 – الآن",
@@ -185,12 +195,12 @@
             "text": "صممت وقدمت تدريبًا وفق دليل PMBOK لأكثر من 40 قياديًا صحيًا، ورفع نسبة نجاح مشاريع المتدربين 25%."
           }
         ],
-        "layout": "cards"
+        "type": "list"
       },
       {
-        "type": "list",
         "heading": "التعليم والشهادات",
         "anchor": "education",
+        "layout": "cards",
         "items": [
           {
             "date": "متوقع مايو 2028",
@@ -209,16 +219,8 @@
             "subtitle": "PMP (PMI، 2023) · PMI-CPMAI (PMI، 2026) · RRT (الهيئة السعودية للتخصصات الصحية، 2019) · RRT-NPS (NBRC، 2020)"
           }
         ],
-        "layout": "cards"
+        "type": "list"
       }
-    ],
-    "status": "متاح لفرص البيانات والمعلوماتية الصحية في أمريكا والسعودية",
-    "highlights": [
-      "RRT-NPS",
-      "PMP",
-      "PMI-CPMAI",
-      "ماجستير جامعة ميشيغان",
-      "Python · SQL · Tableau"
     ]
   }
 }
