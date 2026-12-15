@@ -20,9 +20,8 @@ const sections = h.sections || [];
           <a class="btn btn-primary" href={`mailto:${site.email}`}>{t.email}</a>
           {site.resume && <a class="btn btn-secondary" href={site.resume} download>{t.resume}</a>}
         </div>
-        {(h.highlights?.length > 0 || h.status) && (
+        {h.status && (
           <div class="hero-foot">
-            {h.highlights?.length > 0 && <p class="creds">{h.highlights.filter(Boolean).map((c, n) => <>{n > 0 && <span class="sep" aria-hidden="true"> · </span>}<bdi>{c}</bdi></>)}</p>}
             {h.status && <p class="status">{h.status}</p>}
           </div>
         )}

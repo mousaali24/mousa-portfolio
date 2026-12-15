@@ -9,13 +9,14 @@ import '@fontsource/ibm-plex-sans-arabic/400.css';
 import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/600.css';
 import '../styles/global.css';
-import { getSite, href, UI } from '../lib/data.js';
+import { getSite, getHome, href, UI } from '../lib/data.js';
 
 const { lang = 'en', title, description, altPath = '/', image } = Astro.props;
 const site = getSite();
 const t = UI[lang];
 const other = lang === 'en' ? 'ar' : 'en';
 const name = site.name?.[lang] || site.name?.en;
+const creds = (getHome(lang)?.highlights || []).filter(Boolean);
 const pageTitle = title ? `${title} | ${name}` : `${name} | ${site.tagline?.[lang] || ''}`;
 const desc = description || site.description?.[lang] || '';
 const canonical = new URL(Astro.url.pathname, Astro.site || 'https://example.com').href;
@@ -46,7 +47,7 @@ const arPath = href('ar', altPath);
     <a class="skip" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href={href(lang, '/')}>{name}</a>
+        <a class="brand" href={href(lang, '/')}><span class="brand-name">{name}</span>{creds.length > 0 && <span class="brand-creds"><span class="brand-sep">{lang === 'ar' ? '، ' : ', '}</span><bdi dir="ltr">{creds.join(', ')}</bdi></span>}</a>
         <nav class="nav" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Main'}>
           <a href={href(lang, '/projects/')}>{t.projects}</a>
           <a href={href(lang, '/') + '#experience'}>{t.experience}</a>
