@@ -91,6 +91,10 @@ content:
             list: true
             blockKey: type
             blocks:
+              - name: statement
+                label: Statement (large text that lights up word by word as you scroll)
+                fields:
+                  - { name: text, label: Statement, type: text }
               - name: text
                 label: Text
                 fields:

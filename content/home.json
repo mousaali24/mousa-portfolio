@@ -11,6 +11,10 @@
     "photoAlt": "Portrait of Mousa Alhazmi",
     "sections": [
       {
+        "type": "statement",
+        "text": "I spent years at the bedside as a respiratory therapist, caring for patients from newborns to older adults. Now I turn health data into tools that make that care safer, faster and easier to run."
+      },
+      {
         "heading": "Projects",
         "count": 3,
         "featuredOnly": true,
@@ -125,6 +129,10 @@
     ],
     "photoAlt": "صورة شخصية لموسى الحازمي",
     "sections": [
+      {
+        "type": "statement",
+        "text": "قضيت سنوات بجانب أسرّة المرضى أخصائيًا للعلاج التنفسي، أرعى المرضى من حديثي الولادة إلى كبار السن. واليوم أحوّل البيانات الصحية إلى أدوات تجعل هذه الرعاية أكثر أمانًا وسرعة وسهولة في الإدارة."
+      },
       {
         "heading": "المشاريع",
         "count": 3,

@@ -9,3 +9,8 @@ Rules set by Mousa (keep these on every page):
 - Project cards: the image sits in a soft frame; title in serif; tags as plain grey text.
 - One solid button (black, green on hover) and one outlined button.
 - Never show patient or confidential data.
+
+Motion (inspired by opalapp.com, kept to two moments):
+- One dark statement section after the hero; its words light up as you scroll. Edit the text in Pages CMS (Statement section). No other dark sections.
+- Project cards rise in once, lightly staggered. No other scroll animations, counters, marquees or carousels.
+- The header is a floating rounded bar.

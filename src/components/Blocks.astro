@@ -24,6 +24,13 @@ const projects = getProjects();
       {(b.items || []).map((i) => <div><dt>{i.label}</dt><dd set:html={plain(i.value)} /></div>)}
     </dl>
   );
+  if (b.type === 'statement' && b.text) return (
+    <section class="statement-wrap" id={id} data-statement>
+      <div class="statement-pin">
+        <p class="statement">{b.text.trim().split(/\s+/).map((w, n, all) => <><span class="w">{w}</span>{n < all.length - 1 ? ' ' : ''}</>)}</p>
+      </div>
+    </section>
+  );
   if (b.type === 'text') return (
     <section class="block prose" id={id}>
       {b.heading && <h2>{b.heading}</h2>}

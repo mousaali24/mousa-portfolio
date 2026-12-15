@@ -31,10 +31,12 @@ const sections = h.sections || [];
     </section>
   </div></div>
   {sections.map((s, i) => (
-    <div class="sec">
-      <div class="wrap section">
-        <Blocks blocks={[s]} lang={lang} />
-      </div>
-    </div>
+    s.type === 'statement'
+      ? <div class="sec sec-statement"><div class="wrap"><Blocks blocks={[s]} lang={lang} /></div></div>
+      : <div class="sec">
+          <div class="wrap section">
+            <Blocks blocks={[s]} lang={lang} />
+          </div>
+        </div>
   ))}
 </Base>
