@@ -2,13 +2,11 @@
   "en": {
     "headline": "Health informatics and data analyst with a clinical background",
     "bio": "Former respiratory therapist and VP of Respiratory Care in Saudi Arabia's Ministry of Defense hospitals. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working in Python, SQL and Tableau.",
-    "status": "Open to health data and informatics roles in the US and Saudi Arabia",
+    "status": "Open to health data and informatics roles in the US and Saudi Arabia.",
     "highlights": [
       "RRT-NPS",
       "PMP",
-      "PMI-CPMAI",
-      "University of Michigan MHI + MSI",
-      "Python · SQL · Tableau"
+      "PMI-CPMAI"
     ],
     "photoAlt": "Portrait of Mousa Alhazmi",
     "sections": [
@@ -114,27 +112,16 @@
         ],
         "type": "list"
       }
-<<<<<<< Updated upstream
-=======
-    ],
-    "status": "Open to health data and informatics roles in the US and Saudi Arabia.",
-    "highlights": [
-      "RRT-NPS",
-      "PMP",
-      "PMI-CPMAI"
->>>>>>> Stashed changes
     ]
   },
   "ar": {
     "headline": "محلل بيانات ومعلوماتية صحية بخلفية سريرية",
     "bio": "أخصائي علاج تنفسي سابق ونائب رئيس قسم الرعاية التنفسية في مستشفيات وزارة الدفاع بالمملكة العربية السعودية. أدرس حاليًا ماجستيرًا مزدوجًا في المعلوماتية الصحية وتحليل البيانات بجامعة ميشيغان، وأعمل بأدوات مثل Python و SQL و Tableau.",
-    "status": "متاح لفرص البيانات والمعلوماتية الصحية في أمريكا والسعودية",
+    "status": "متاح لفرص البيانات والمعلوماتية الصحية في الولايات المتحدة والسعودية.",
     "highlights": [
       "RRT-NPS",
       "PMP",
-      "PMI-CPMAI",
-      "ماجستير جامعة ميشيغان",
-      "Python · SQL · Tableau"
+      "PMI-CPMAI"
     ],
     "photoAlt": "صورة شخصية لموسى الحازمي",
     "sections": [
@@ -234,15 +221,6 @@
         ],
         "type": "list"
       }
-<<<<<<< Updated upstream
-=======
-    ],
-    "status": "متاح لفرص البيانات والمعلوماتية الصحية في الولايات المتحدة والسعودية.",
-    "highlights": [
-      "RRT-NPS",
-      "PMP",
-      "PMI-CPMAI"
->>>>>>> Stashed changes
     ]
   }
 }
