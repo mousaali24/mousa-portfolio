@@ -2,6 +2,8 @@
 import '@fontsource/ibm-plex-serif/400.css';
 import '@fontsource/ibm-plex-serif/400-italic.css';
 import '@fontsource/ibm-plex-serif/500.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/ibm-plex-sans/400.css';
 import '@fontsource/ibm-plex-sans/500.css';
 import '@fontsource/ibm-plex-sans/600.css';
@@ -99,7 +101,8 @@ const arPath = href('ar', altPath);
             var p = (vh * 0.25 - r.top) / Math.max(1, r.height - vh * 0.95);
             p = Math.min(1, Math.max(0, p));
             var words = b.querySelectorAll('.w');
-            var lit = Math.round(p * words.length);
+            b.style.setProperty('--p', p.toFixed(3));
+            var lit = Math.round(Math.min(1, p * 1.15) * words.length);
             for (var i = 0; i < words.length; i++) words[i].classList.toggle('on', i < lit);
           });
         }

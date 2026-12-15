@@ -92,9 +92,12 @@ content:
             blockKey: type
             blocks:
               - name: statement
-                label: Statement (large text that lights up word by word as you scroll)
+                label: Statement (lights up as you scroll; code editor or large text)
                 fields:
-                  - { name: text, label: Statement, type: text }
+                  - { name: code, label: Code (shown as a code editor; leave empty to use the plain statement below), type: code }
+                  - { name: filename, label: File name on the editor tab (e.g. mousa.ts), type: string }
+                  - { name: showLungs, label: Show the lungs drawing, type: boolean, default: true }
+                  - { name: text, label: Plain statement (used only when Code is empty), type: text }
               - name: text
                 label: Text
                 fields:

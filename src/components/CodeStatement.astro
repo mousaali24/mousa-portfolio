@@ -1,0 +1,57 @@
+---
+// A short code file that tells the story, lit token by token as the reader scrolls,
+// beside a line drawing of lungs whose airways end in data points.
+const { code = '', filename = 'mousa.ts', lungs = true, lang = 'en' } = Astro.props;
+
+// Tiny tokenizer: comments, strings, keywords, keys, punctuation, words.
+function tokenize(line) {
+  const out = [];
+  const re = /(\/\/.*$)|("[^"]*")|\b(const|let|export|default|return|import|from)\b|([A-Za-z_][\w]*)(?=\s*:)|([{}\[\](),;:=+→])|(\s+)|([^\s{}\[\](),;:=+"]+)/g;
+  let m;
+  while ((m = re.exec(line))) {
+    if (m[1]) out.push({ t: 'com', v: m[1] });
+    else if (m[2]) out.push({ t: 'str', v: m[2] });
+    else if (m[3]) out.push({ t: 'kw', v: m[3] });
+    else if (m[4]) out.push({ t: 'key', v: m[4] });
+    else if (m[5]) out.push({ t: 'pun', v: m[5] });
+    else if (m[6]) out.push({ t: 'sp', v: m[6] });
+    else if (m[7]) out.push({ t: 'id', v: m[7] });
+  }
+  return out;
+}
+const lines = code.replace(/\r/g, '').replace(/\s+$/, '').split('\n').map(tokenize);
+
+// Lung drawing (viewBox 400 x 440). Right lung mirrors the left.
+const mirror = (d) => d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g, (_, x, y) => `${400 - Number(x)},${y}`);
+const lobeL = 'M182,138 C176,112 150,100 122,112 C88,128 66,190 60,262 C55,322 62,372 96,388 C126,402 166,388 178,356 C184,334 184,300 182,268 Z';
+const branchesL = [
+  'M200,150 C192,166 176,178 160,186',
+  'M160,186 C146,204 136,220 128,236 C120,254 112,272 104,292',
+  'M128,236 C134,258 138,280 140,300 C138,318 134,334 128,350',
+  'M160,186 C162,212 163,236 162,260 C161,284 160,306 158,330',
+  'M104,292 C100,306 96,318 92,332',
+];
+const nodesL = [[104, 292], [92, 332], [140, 300], [128, 350], [162, 260], [158, 330]];
+const paths = [
+  { d: 'M200,32 L200,150', k: 0 },
+  ...branchesL.map((d, i) => ({ d, k: 1 + i * 0.5 })),
+  ...branchesL.map((d, i) => ({ d: mirror(d), k: 1 + i * 0.5 })),
+];
+const nodes = [...nodesL, ...nodesL.map(([x, y]) => [400 - x, y])];
+---
+<div class="code-statement">
+  <figure class="editor" dir="ltr" aria-label={lang === 'ar' ? 'رحلتي من العلاج التنفسي إلى البيانات، مكتوبة كشيفرة' : 'My path from respiratory therapy to data, written as code'}>
+    <figcaption class="editor-bar"><span class="editor-tab">{filename}</span></figcaption>
+    <pre class="editor-code"><code>{lines.map((toks, n) => (
+<span class="ln"><span class="ln-no" aria-hidden="true">{n + 1}</span><span class="ln-text">{toks.map((tk) => tk.t === 'sp' ? tk.v : <span class={`w tk-${tk.t}`}>{tk.t === 'str' || tk.t === 'com' ? <bdi>{tk.v}</bdi> : tk.v}</span>)}</span></span>
+))}</code></pre>
+  </figure>
+  {lungs && (
+    <svg class="lungs" viewBox="0 0 400 440" aria-hidden="true" focusable="false">
+      <path class="lobe" d={lobeL} pathLength="1" />
+      <path class="lobe" d={mirror(lobeL)} pathLength="1" />
+      {paths.map((p) => <path class="airway" d={p.d} pathLength="1" style={`--k:${p.k}`} />)}
+      {nodes.map(([x, y], i) => <circle class="node" cx={x} cy={y} r="5" style={`--i:${i % 6}`} />)}
+    </svg>
+  )}
+</div>

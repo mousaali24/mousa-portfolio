@@ -13,7 +13,10 @@
     "sections": [
       {
         "text": "I spent years at the bedside as a respiratory therapist, caring for patients from newborns to older adults. Now I turn health data into tools that make that care safer, faster and easier to run.",
-        "type": "statement"
+        "type": "statement",
+        "code": "// mousa.ts: from the bedside to the dataset\nconst mousa = {\n  was:      \"Respiratory therapist\",\n  settings: [\"ICU\", \"ER\"],\n  patients: \"Newborns to older adults\",\n  now:      \"Health informatics + data analytics\",\n  stack:    [\"Python\", \"SQL\", \"Tableau\"],\n  goal:     \"Safer, simpler care, built from data\",\n};\n\nexport default mousa;",
+        "filename": "mousa.ts",
+        "showLungs": true
       },
       {
         "heading": "Projects",
@@ -139,7 +142,10 @@
     "sections": [
       {
         "text": "قضيت سنوات بجانب أسرّة المرضى أخصائيًا للعلاج التنفسي، أرعى المرضى من حديثي الولادة إلى كبار السن. واليوم أحوّل البيانات الصحية إلى أدوات تجعل هذه الرعاية أكثر أمانًا وسرعة وسهولة في الإدارة.",
-        "type": "statement"
+        "type": "statement",
+        "code": "// موسى: من سرير المريض إلى البيانات\nconst mousa = {\n  was:      \"أخصائي علاج تنفسي\",\n  settings: [\"العناية المركزة\", \"الطوارئ\"],\n  patients: \"من الخدج إلى كبار السن\",\n  now:      \"المعلوماتية الصحية وتحليل البيانات\",\n  stack:    [\"Python\", \"SQL\", \"Tableau\"],\n  goal:     \"رعاية أكثر أمانًا وبساطة من البيانات\",\n};\n\nexport default mousa;",
+        "filename": "mousa.ts",
+        "showLungs": true
       },
       {
         "heading": "المشاريع",

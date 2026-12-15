@@ -11,7 +11,7 @@ Rules set by Mousa (keep these on every page):
 - Never show patient or confidential data.
 
 Motion (inspired by opalapp.com, kept to two moments):
-- One dark statement section after the hero; its words light up as you scroll. Edit the text in Pages CMS (Statement section). The contact band is the only other dark section, in the same near-black.
+- One dark statement section after the hero, shown as a code editor (IBM Plex Mono, the only place monospace is used) with a line drawing of lungs on the right whose airways end in green data points. Code lights up token by token and the lungs draw themselves as you scroll. Lungs stay on the right in Arabic too. Edit the code in Pages CMS (Statement section). The contact band is the only other dark section, in the same near-black.
 - Project cards rise in once, lightly staggered. No other scroll animations, counters, marquees or carousels.
 - The header is a floating rounded bar.
 
