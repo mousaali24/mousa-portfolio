@@ -42,7 +42,7 @@ const projects = getProjects();
     </figure>
   );
   if (b.type === 'imageText') return (
-    <div class={`block image-text ${b.imageSide === 'end' ? 'end' : ''}`} id={id}>
+    <div class={`block image-text ${b.imageSide === 'end' ? 'end' : ''} size-${b.imageSize || 'medium'}`} id={id}>
       {b.image && <div class="it-media"><img src={b.image} alt={b.alt || ''} loading="lazy" decoding="async" /></div>}
       <section class="it-text">{b.heading && <h2>{b.heading}</h2>}<div class="rich" set:html={rich(b.body)} /></section>
     </div>
@@ -51,7 +51,7 @@ const projects = getProjects();
     <section class="block" id={id}>
       {b.heading && <h2 class="block-title">{b.heading}</h2>}
       {b.intro && <div class="block-intro rich" set:html={rich(b.intro)} />}
-      <div class="gallery">
+      <div class={`gallery size-${b.imageSize || 'medium'}`}>
         {(b.items || []).map((g) => <div>{g.image && <img src={g.image} alt={g.alt || ''} loading="lazy" decoding="async" />}{g.title && <h3>{g.title}</h3>}{g.text && <div class="rich" set:html={rich(g.text)} />}</div>)}
       </div>
     </section>

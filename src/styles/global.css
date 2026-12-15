@@ -129,6 +129,16 @@ html[lang='ar'] .case-head h1 { letter-spacing: 0; line-height: 1.35; max-width:
 .figure img { margin-inline: auto; border-radius: var(--radius); border: 1px solid var(--line); }
 .figure.normal img { max-width: 1000px; width: 100%; }
 .figure.wide img, .figure.full img { width: 100%; }
+.figure.small img { max-width: 480px; width: 100%; }
+.figure.medium img { max-width: 720px; width: 100%; }
+.image-text.size-small .it-media { flex: 2 1 300px; max-width: 420px; }
+.image-text.size-small .it-text { flex: 3 1 360px; }
+.image-text.size-large .it-media { flex: 2 1 560px; }
+.image-text.size-large .it-text { flex: 1 1 280px; }
+.gallery.size-small { grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); }
+.gallery.size-small img { max-width: 200px; }
+.gallery.size-large { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+.gallery.size-large img { max-width: 420px; }
 .figure figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 12px; }
 .image-text { display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center; }
 .image-text.end { flex-direction: row-reverse; }

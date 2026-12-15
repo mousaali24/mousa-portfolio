@@ -117,7 +117,7 @@ content:
                     label: Width
                     type: select
                     options:
-                      values: [normal, wide]
+                      values: [ { value: small, label: Small }, { value: medium, label: Medium }, { value: normal, label: Large (default) }, { value: wide, label: Full width } ]
               - name: imageText
                 label: Image beside text
                 fields:
@@ -130,11 +130,21 @@ content:
                     type: select
                     options:
                       values: [start, end]
+                  - name: imageSize
+                    label: Image size
+                    type: select
+                    options:
+                      values: [ { value: small, label: Small }, { value: medium, label: Medium (default) }, { value: large, label: Large } ]
               - name: gallery
                 label: Gallery (images with short text)
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: intro, label: Intro text, type: text }
+                  - name: imageSize
+                    label: Image size
+                    type: select
+                    options:
+                      values: [ { value: small, label: Small }, { value: medium, label: Medium (default) }, { value: large, label: Large } ]
                   - name: items
                     label: Items
                     type: object
