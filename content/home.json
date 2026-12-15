@@ -35,7 +35,8 @@
             "subtitle": "Armed Forces Hospital, Ministry of Defense, Saudi Arabia",
             "text": "- As VP of Respiratory Care, led CBAHI-aligned quality projects that improved accreditation scores 15% and cut documentation time 30%.\n- Cerner EHR super-user, training staff across adult critical care and PICU."
           }
-        ]
+        ],
+        "layout": "timeline"
       },
       {
         "type": "list",
@@ -72,7 +73,8 @@
             "subtitle": "Ministry of Defense health services, Saudi Arabia",
             "text": "Designed and delivered PMBOK-aligned training to 40+ healthcare leaders, improving trainee project success rates by 25%."
           }
-        ]
+        ],
+        "layout": "cards"
       },
       {
         "type": "list",
@@ -95,8 +97,17 @@
             "title": "Certifications",
             "subtitle": "PMP (PMI, 2023) · PMI-CPMAI (PMI, 2026) · RRT (SCFHS, 2019) · RRT-NPS (NBRC, 2020)"
           }
-        ]
+        ],
+        "layout": "cards"
       }
+    ],
+    "status": "Open to health data and informatics roles in the US and Saudi Arabia",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI",
+      "University of Michigan MHI + MSI",
+      "Python · SQL · Tableau"
     ]
   },
   "ar": {
@@ -135,7 +146,8 @@
             "subtitle": "مستشفى القوات المسلحة، وزارة الدفاع، المملكة العربية السعودية",
             "text": "- بصفتي نائب رئيس قسم الرعاية التنفسية، قدت مشاريع جودة متوافقة مع معايير سباهي رفعت درجات الاعتماد 15% وخفّضت وقت التوثيق 30%.\n- مستخدم خبير لنظام Cerner، ودرّبت الكوادر في العناية المركزة للكبار والأطفال."
           }
-        ]
+        ],
+        "layout": "timeline"
       },
       {
         "type": "list",
@@ -172,7 +184,8 @@
             "subtitle": "الخدمات الصحية بوزارة الدفاع، المملكة العربية السعودية",
             "text": "صممت وقدمت تدريبًا وفق دليل PMBOK لأكثر من 40 قياديًا صحيًا، ورفع نسبة نجاح مشاريع المتدربين 25%."
           }
-        ]
+        ],
+        "layout": "cards"
       },
       {
         "type": "list",
@@ -195,8 +208,17 @@
             "title": "الشهادات المهنية",
             "subtitle": "PMP (PMI، 2023) · PMI-CPMAI (PMI، 2026) · RRT (الهيئة السعودية للتخصصات الصحية، 2019) · RRT-NPS (NBRC، 2020)"
           }
-        ]
+        ],
+        "layout": "cards"
       }
+    ],
+    "status": "متاح لفرص البيانات والمعلوماتية الصحية في أمريكا والسعودية",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI",
+      "ماجستير جامعة ميشيغان",
+      "Python · SQL · Tableau"
     ]
   }
 }

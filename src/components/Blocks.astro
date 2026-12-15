@@ -78,10 +78,10 @@ const projects = getProjects();
   if (b.type === 'list') return (
     <section class="block" id={id}>
       {b.heading && <h2 class="section-title">{b.heading}</h2>}
-      <div class="list-items">
+      <div class={`list-items ${b.layout === 'cards' ? 'as-cards' : 'as-timeline'}`}>
         {(b.items || []).map((i) => (
           <div>
-            <span class="l-date">{i.date}</span>
+            {i.date && <span class="l-date"><bdi>{i.date}</bdi></span>}
             <div>
               {i.link ? <h3><a href={/^\/(?!files|images)/.test(i.link) ? href(lang, i.link) : i.link} target={/^https?:/.test(i.link) ? '_blank' : undefined} rel="noopener">{i.title}</a></h3> : <h3>{i.title}</h3>}
               {i.subtitle && <p class="l-sub">{i.subtitle}</p>}

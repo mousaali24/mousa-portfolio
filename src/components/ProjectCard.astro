@@ -11,6 +11,7 @@ const title = c.cardTitle || c.title;
   <div class="card-body">
     <h3>{title}</h3>
     {c.cardText && <p>{c.cardText}</p>}
-    {c.tags && <span class="tags">{c.tags}</span>}
+    {c.tags && <ul class="tags">{c.tags.split(/\s*[·•,]\s*/).filter(Boolean).map((tag) => <li><bdi>{tag}</bdi></li>)}</ul>}
+    <span class="card-more">{lang === 'ar' ? 'عرض المشروع' : 'View case study'}<span class="arrow" aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></span>
   </div>
 </a>

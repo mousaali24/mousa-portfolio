@@ -79,6 +79,8 @@ content:
         fields:
           - { name: headline, label: Headline, type: string }
           - { name: bio, label: Short bio, type: text }
+          - { name: status, label: Availability line (e.g. Open to roles in the US and Saudi Arabia), type: string }
+          - { name: highlights, label: Credential chips under the buttons, type: string, list: true }
           - { name: photo, label: Photo (leave empty to use the site photo), type: image }
           - { name: photoAlt, label: Photo description, type: string }
           - &sections
@@ -173,6 +175,10 @@ content:
                 fields:
                   - { name: heading, label: Heading, type: string }
                   - { name: anchor, label: Anchor id (optional, e.g. experience), type: string }
+                  - name: layout
+                    label: Layout
+                    type: select
+                    options: { values: [ { value: timeline, label: Timeline }, { value: cards, label: Cards } ] }
                   - name: items
                     label: Entries
                     type: object
@@ -234,6 +240,8 @@ content:
         fields:
           - { name: headline, label: Headline, type: string }
           - { name: bio, label: Short bio, type: text }
+          - { name: status, label: Availability line (e.g. Open to roles in the US and Saudi Arabia), type: string }
+          - { name: highlights, label: Credential chips under the buttons, type: string, list: true }
           - { name: photo, label: Photo (leave empty to use the site photo), type: image }
           - { name: photoAlt, label: Photo description, type: string }
           - *sections
