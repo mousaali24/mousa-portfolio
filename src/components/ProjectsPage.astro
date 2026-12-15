@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from './ProjectCard.astro';
+import { getProjects, getSite, UI } from '../lib/data.js';
+const { lang } = Astro.props;
+const t = UI[lang];
+const site = getSite();
+const projects = getProjects();
+---
+<Base lang={lang} title={t.allProjects} altPath="/projects/">
+  <div class="wrap section">
+    <h1 class="section-title">{t.allProjects}</h1>
+    {site.projectsIntro?.[lang] && <p class="block-intro">{site.projectsIntro[lang]}</p>}
+    <div class="cards">
+      {projects.map((p) => <ProjectCard project={p} lang={lang} />)}
+    </div>
+  </div>
+</Base>

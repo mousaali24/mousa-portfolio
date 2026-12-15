@@ -1,0 +1,213 @@
+{
+  "slug": "overcome",
+  "order": 3,
+  "featured": true,
+  "published": true,
+  "cover": "/images/overcome-cover.jpg",
+  "en": {
+    "title": "Overcome: turning the 30 minutes after a meal into a walk",
+    "cardTitle": "Overcome: post-meal walking habits",
+    "cardText": "A mobile app concept for people with prediabetes, built with a team of five.",
+    "tags": "Figma · UX research",
+    "coverAlt": "Three screens from the Overcome app prototype",
+    "summary": "A mobile app concept for adults with prediabetes. Light movement within 30 minutes of eating helps steady blood sugar, so Overcome gives people an immediate, friendly reason to get up after each meal.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Health informatics lead in a team of five"
+          },
+          {
+            "label": "Course",
+            "value": "SI 684, University of Michigan, 2026"
+          },
+          {
+            "label": "Team",
+            "value": "Victor Fang, Jessica Donoho, Monica Cichon, Victoria Ribeiro"
+          },
+          {
+            "label": "Tools",
+            "value": "Figma, user-centered agile development"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The problem",
+            "body": "Prediabetes causes no pain and no symptoms, so it is easy to ignore. Without action, up to 70% of people with it develop type 2 diabetes in their lifetime. The habit that helps most is small and well timed: a short walk soon after eating."
+          },
+          {
+            "heading": "The idea",
+            "body": "Tie movement to a cue people already have, the meal. Logging a meal opens a 30-minute window, and walking inside it feeds a virtual pet, counts toward a group goal and unlocks rewards."
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "heading": "Four features",
+        "items": [
+          {
+            "image": "/images/overcome-intention.png",
+            "alt": "Home screen with the intention setting card",
+            "title": "Intention setting",
+            "text": "Users pick a realistic goal, such as a 10-minute walk after three meals, and sign a short commitment."
+          },
+          {
+            "image": "/images/overcome-walk.png",
+            "alt": "Home screen during an active post-breakfast walk",
+            "title": "The post-meal window",
+            "text": "Logging a meal starts the 30-minute window, with daily and weekly progress always on the home screen."
+          },
+          {
+            "image": "/images/overcome-pet.png",
+            "alt": "Virtual pet screen showing Finn's happiness, activity, food and cleanliness",
+            "title": "A virtual pet",
+            "text": "Each walk energizes the pet and fills its health bars, an instant emotional reward for moving."
+          },
+          {
+            "image": "/images/overcome-challenge.png",
+            "alt": "Group challenge screen with a shared 100-minute walking goal",
+            "title": "Walking parties",
+            "text": "Friends pool their minutes toward one shared weekly goal and earn stickers and pet supplies together."
+          }
+        ]
+      },
+      {
+        "type": "highlight",
+        "heading": "Two design decisions",
+        "items": [
+          {
+            "title": "A pet that never dies",
+            "text": "Reward-based habit apps often punish missed days, and a withering pet creates fear of loss that ends in deleting the app. Our pet gets sleepy when inactive and recovers with movement. No shame, only a reason to come back."
+          },
+          {
+            "title": "One group challenge at a time",
+            "text": "Several challenges motivate very active users but overwhelm people with lower fitness, who are our main audience. A single shared goal keeps social accountability supportive, and completion stays anonymous."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "What I learned and what comes next",
+        "body": "Habits stick when they ride on cues people already have, and rewards, achievable goals and gentle social accountability keep them going. The next step is testing with people at risk of prediabetes to see whether the goals, pet rewards and group challenges feel motivating and achievable."
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "View the Figma prototype",
+            "url": "https://www.figma.com/design/PSV7dxV1hJqPw4yCcHfZh4/SI-684-Overcome-App?node-id=4637-2865",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "Overcome: تحويل الثلاثين دقيقة بعد الوجبة إلى مشي",
+    "cardTitle": "Overcome: عادة المشي بعد الوجبات",
+    "cardText": "تطبيق جوال لمن لديهم مقدمات السكري، صُمّم مع فريق من خمسة أعضاء.",
+    "tags": "Figma · أبحاث تجربة المستخدم",
+    "coverAlt": "ثلاث شاشات من النموذج الأولي لتطبيق Overcome",
+    "summary": "فكرة تطبيق جوال للبالغين المصابين بمقدمات السكري. الحركة الخفيفة خلال ثلاثين دقيقة من الأكل تساعد على استقرار سكر الدم، لذا يمنح التطبيق المستخدم سببًا فوريًا ولطيفًا للنهوض بعد كل وجبة.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "مسؤول المعلوماتية الصحية في فريق من خمسة"
+          },
+          {
+            "label": "المقرر",
+            "value": "SI 684، جامعة ميشيغان، 2026"
+          },
+          {
+            "label": "الفريق",
+            "value": "فيكتور فانغ، جيسيكا دونوهو، مونيكا سيشون، فيكتوريا ريبيرو"
+          },
+          {
+            "label": "الأدوات",
+            "value": "Figma، التطوير الرشيق المتمحور حول المستخدم"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "المشكلة",
+            "body": "مقدمات السكري لا تسبب ألمًا ولا أعراضًا، فيسهل تجاهلها. ودون تدخل، يُصاب ما يصل إلى 70% من المصابين بها بالسكري من النوع الثاني خلال حياتهم. والعادة الأكثر فائدة صغيرة وفي وقتها: مشي قصير بعد الأكل مباشرة."
+          },
+          {
+            "heading": "الفكرة",
+            "body": "ربط الحركة بإشارة موجودة أصلًا في يوم المستخدم: الوجبة. تسجيل الوجبة يفتح نافذة مدتها ثلاثون دقيقة، والمشي خلالها يغذّي حيوانًا افتراضيًا ويُحتسب ضمن هدف جماعي ويفتح مكافآت."
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "heading": "أربع ميزات",
+        "items": [
+          {
+            "image": "/images/overcome-intention.png",
+            "alt": "الشاشة الرئيسية مع بطاقة تحديد النية",
+            "title": "تحديد النية",
+            "text": "يختار المستخدم هدفًا واقعيًا، كالمشي عشر دقائق بعد ثلاث وجبات، ويوقّع التزامًا قصيرًا."
+          },
+          {
+            "image": "/images/overcome-walk.png",
+            "alt": "الشاشة الرئيسية أثناء المشي بعد الإفطار",
+            "title": "نافذة ما بعد الوجبة",
+            "text": "تسجيل الوجبة يبدأ نافذة الثلاثين دقيقة، مع عرض التقدم اليومي والأسبوعي دائمًا في الشاشة الرئيسية."
+          },
+          {
+            "image": "/images/overcome-pet.png",
+            "alt": "شاشة الحيوان الافتراضي",
+            "title": "حيوان افتراضي",
+            "text": "كل مشية تنشّط الحيوان وتملأ مؤشرات صحته، مكافأة عاطفية فورية على الحركة."
+          },
+          {
+            "image": "/images/overcome-challenge.png",
+            "alt": "شاشة التحدي الجماعي",
+            "title": "مجموعات المشي",
+            "text": "يجمع الأصدقاء دقائقهم نحو هدف أسبوعي مشترك واحد، ويكسبون معًا ملصقات ومستلزمات للحيوان."
+          }
+        ]
+      },
+      {
+        "type": "highlight",
+        "heading": "قراران في التصميم",
+        "items": [
+          {
+            "title": "حيوان لا يموت",
+            "text": "كثير من تطبيقات العادات تعاقب على الأيام الفائتة، والحيوان الذابل يولّد خوفًا من الفقد ينتهي بحذف التطبيق. حيواننا يشعر بالنعاس عند الخمول ويتعافى بالحركة. لا خجل، بل سبب للعودة."
+          },
+          {
+            "title": "تحدٍّ جماعي واحد في كل مرة",
+            "text": "التحديات المتعددة تحفّز النشطين جدًا لكنها تُرهق ذوي اللياقة الأقل، وهم جمهورنا الأساسي. الهدف المشترك الواحد يُبقي المساءلة الاجتماعية داعمة، ويبقى الإنجاز مجهول الهوية."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "ما تعلمته والخطوة التالية",
+        "body": "تترسّخ العادات حين ترتبط بإشارات موجودة أصلًا، وتستمر بالمكافآت والأهداف الممكنة والمساءلة الاجتماعية اللطيفة. الخطوة التالية اختبار التطبيق مع أشخاص معرّضين لمقدمات السكري، لمعرفة ما إذا كانت الأهداف ومكافآت الحيوان والتحديات الجماعية محفّزة وقابلة للتحقيق."
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "عرض النموذج الأولي على Figma",
+            "url": "https://www.figma.com/design/PSV7dxV1hJqPw4yCcHfZh4/SI-684-Overcome-App?node-id=4637-2865",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

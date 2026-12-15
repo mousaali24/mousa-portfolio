@@ -1,0 +1,202 @@
+{
+  "en": {
+    "headline": "Health informatics and data analyst with a clinical background",
+    "bio": "Former respiratory therapist and VP of Respiratory Care in Saudi Arabia's Ministry of Defense hospitals. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working in Python, SQL and Tableau.",
+    "photoAlt": "Portrait of Mousa Alhazmi",
+    "sections": [
+      {
+        "type": "projects",
+        "heading": "Projects",
+        "count": 3,
+        "featuredOnly": true,
+        "showAllLink": true
+      },
+      {
+        "type": "list",
+        "heading": "Experience",
+        "anchor": "experience",
+        "items": [
+          {
+            "date": "May 2026 – Now",
+            "title": "Research Assistant, Data Analyst",
+            "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
+            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck."
+          },
+          {
+            "date": "Jan 2026 – Now",
+            "title": "Clinical Product Lead",
+            "subtitle": "Hippo Tech, Ann Arbor",
+            "text": "Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback and usability testing.",
+            "link": "/projects/hippo-clinical-dashboard/"
+          },
+          {
+            "date": "May 2021 – Aug 2025",
+            "title": "Respiratory Specialist and Project Manager",
+            "subtitle": "Armed Forces Hospital, Ministry of Defense, Saudi Arabia",
+            "text": "- As VP of Respiratory Care, led CBAHI-aligned quality projects that improved accreditation scores 15% and cut documentation time 30%.\n- Cerner EHR super-user, training staff across adult critical care and PICU."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "heading": "Leadership and contributions",
+        "anchor": "contributions",
+        "items": [
+          {
+            "date": "Jul 2026 – Now",
+            "title": "MHI Committee Representative",
+            "subtitle": "University of Michigan School of Information",
+            "text": "Contributing to the MHI curriculum redesign with faculty to align it with what the market needs."
+          },
+          {
+            "date": "May 2026 – Now",
+            "title": "Program Officer, Engaged Learning Leaders",
+            "subtitle": "University of Michigan School of Information",
+            "text": "Managing two client-based student project teams and serving as liaison with Family Medicine at Michigan Medicine."
+          },
+          {
+            "date": "May 2026 – Now",
+            "title": "Vice President, Health Informatics Student Organization",
+            "subtitle": "University of Michigan School of Information",
+            "text": "Guiding MHI students on careers and internships; set up on-campus workshops with HIMSS to help students earn HIMSS certification."
+          },
+          {
+            "date": "2024",
+            "title": "Respiratory Care Symposium 2024",
+            "subtitle": "Armed Forces Hospital, Saudi Arabia",
+            "text": "Led a symposium for 80+ attendees across five professions, which produced three new quality improvement projects."
+          },
+          {
+            "date": "2021 – 2025",
+            "title": "Project management trainer",
+            "subtitle": "Ministry of Defense health services, Saudi Arabia",
+            "text": "Designed and delivered PMBOK-aligned training to 40+ healthcare leaders, improving trainee project success rates by 25%."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "heading": "Education and certifications",
+        "anchor": "education",
+        "items": [
+          {
+            "date": "Expected May 2028",
+            "title": "MHI and MSI (Data Analytics), dual degree",
+            "subtitle": "University of Michigan · GPA 3.8/4.0",
+            "text": "Also: Graduate Certificate in Entrepreneurship and Innovation, and the Entrepreneurial Leadership Program."
+          },
+          {
+            "date": "May 2019",
+            "title": "B.S., Cardiorespiratory Science",
+            "subtitle": "University of South Alabama"
+          },
+          {
+            "date": "2019 – 2026",
+            "title": "Certifications",
+            "subtitle": "PMP (PMI, 2023) · PMI-CPMAI (PMI, 2026) · RRT (SCFHS, 2019) · RRT-NPS (NBRC, 2020)"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "headline": "محلل بيانات ومعلوماتية صحية بخلفية سريرية",
+    "bio": "أخصائي علاج تنفسي سابق ونائب رئيس قسم الرعاية التنفسية في مستشفيات وزارة الدفاع بالمملكة العربية السعودية. أدرس حاليًا ماجستيرًا مزدوجًا في المعلوماتية الصحية وتحليل البيانات بجامعة ميشيغان، وأعمل بأدوات مثل Python و SQL و Tableau.",
+    "photoAlt": "صورة شخصية لموسى الحازمي",
+    "sections": [
+      {
+        "type": "projects",
+        "heading": "المشاريع",
+        "count": 3,
+        "featuredOnly": true,
+        "showAllLink": true
+      },
+      {
+        "type": "list",
+        "heading": "الخبرات",
+        "anchor": "experience",
+        "items": [
+          {
+            "date": "مايو 2026 – الآن",
+            "title": "مساعد باحث، محلل بيانات",
+            "subtitle": "مركز هندسة الرعاية الصحية وسلامة المرضى، جامعة ميشيغان",
+            "text": "- حللت أكثر من 14,700 حالة جراحية للأطفال لقياس نسبة إلغاء بين 16 و18% وأسبابها، ودعمت استراتيجية حجز زائد عُرضت على قسم الأنف والأذن والحنجرة للأطفال في Michigan Medicine.\n- خفّضت زمن تشغيل محاكاة الجدولة بنسبة 96% (من نحو 66 دقيقة إلى أقل من 3) بإزالة اختناق في قاعدة البيانات."
+          },
+          {
+            "date": "يناير 2026 – الآن",
+            "title": "قائد المنتج السريري",
+            "subtitle": "Hippo Tech، آن آربر",
+            "text": "حوّلت لوحة معلومات ثابتة للأطباء إلى نموذج أولي تفاعلي لدعم القرار بالذكاء الاصطناعي للاستشارات التخصصية عن بُعد، بناءً على ملاحظات الأطباء واختبار قابلية الاستخدام.",
+            "link": "/projects/hippo-clinical-dashboard/"
+          },
+          {
+            "date": "مايو 2021 – أغسطس 2025",
+            "title": "أخصائي علاج تنفسي ومدير مشاريع",
+            "subtitle": "مستشفى القوات المسلحة، وزارة الدفاع، المملكة العربية السعودية",
+            "text": "- بصفتي نائب رئيس قسم الرعاية التنفسية، قدت مشاريع جودة متوافقة مع معايير سباهي رفعت درجات الاعتماد 15% وخفّضت وقت التوثيق 30%.\n- مستخدم خبير لنظام Cerner، ودرّبت الكوادر في العناية المركزة للكبار والأطفال."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "heading": "القيادة والمساهمات",
+        "anchor": "contributions",
+        "items": [
+          {
+            "date": "يوليو 2026 – الآن",
+            "title": "ممثل لجنة برنامج ماجستير المعلوماتية الصحية",
+            "subtitle": "كلية المعلومات، جامعة ميشيغان",
+            "text": "أساهم مع أعضاء هيئة التدريس في إعادة تصميم المنهج ليواكب احتياجات سوق العمل."
+          },
+          {
+            "date": "مايو 2026 – الآن",
+            "title": "مسؤول برنامج، قادة التعلم التطبيقي",
+            "subtitle": "كلية المعلومات، جامعة ميشيغان",
+            "text": "أدير فريقين طلابيين يعملان على مشاريع لعملاء، وأنسق مع قسم طب الأسرة في Michigan Medicine."
+          },
+          {
+            "date": "مايو 2026 – الآن",
+            "title": "نائب رئيس منظمة طلاب المعلوماتية الصحية",
+            "subtitle": "كلية المعلومات، جامعة ميشيغان",
+            "text": "أرشد الطلاب في المسار المهني والتدريب، وأسست ورش عمل مع HIMSS لمساعدة الطلاب على نيل شهادتها."
+          },
+          {
+            "date": "2024",
+            "title": "ملتقى الرعاية التنفسية 2024",
+            "subtitle": "مستشفى القوات المسلحة، المملكة العربية السعودية",
+            "text": "قدت ملتقى لأكثر من 80 مشاركًا من خمس مهن، نتجت عنه ثلاثة مشاريع جديدة لتحسين الجودة."
+          },
+          {
+            "date": "2021 – 2025",
+            "title": "مدرب إدارة مشاريع",
+            "subtitle": "الخدمات الصحية بوزارة الدفاع، المملكة العربية السعودية",
+            "text": "صممت وقدمت تدريبًا وفق دليل PMBOK لأكثر من 40 قياديًا صحيًا، ورفع نسبة نجاح مشاريع المتدربين 25%."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "heading": "التعليم والشهادات",
+        "anchor": "education",
+        "items": [
+          {
+            "date": "متوقع مايو 2028",
+            "title": "ماجستير مزدوج في المعلوماتية الصحية وعلوم المعلومات (تحليل البيانات)",
+            "subtitle": "جامعة ميشيغان · المعدل 3.8 من 4.0",
+            "text": "إضافة إلى الشهادة العليا في ريادة الأعمال والابتكار، وبرنامج القيادة الريادية."
+          },
+          {
+            "date": "مايو 2019",
+            "title": "بكالوريوس علوم القلب والجهاز التنفسي",
+            "subtitle": "جامعة جنوب ألاباما"
+          },
+          {
+            "date": "2019 – 2026",
+            "title": "الشهادات المهنية",
+            "subtitle": "PMP (PMI، 2023) · PMI-CPMAI (PMI، 2026) · RRT (الهيئة السعودية للتخصصات الصحية، 2019) · RRT-NPS (NBRC، 2020)"
+          }
+        ]
+      }
+    ]
+  }
+}

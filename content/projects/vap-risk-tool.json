@@ -1,0 +1,269 @@
+{
+  "slug": "vap-risk-tool",
+  "order": 4,
+  "featured": false,
+  "published": true,
+  "cover": "/images/vap-report.png",
+  "en": {
+    "title": "A rule-based tool that flags ventilator-associated pneumonia risk",
+    "cardTitle": "VAP risk assessment tool",
+    "cardText": "A Python tool that turns ICU prevention guidelines into a bedside risk level and next steps.",
+    "tags": "Python · clinical decision support",
+    "coverAlt": "Report printed by the VAP risk tool",
+    "summary": "A Python tool that turns published VAP prevention guidelines into a bedside risk level and next steps, built on what I saw as a respiratory therapist in adult and pediatric ICUs.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Clinical logic and Python development, in a team project"
+          },
+          {
+            "label": "Course",
+            "value": "SI 542, University of Michigan"
+          },
+          {
+            "label": "Evidence",
+            "value": "Canadian VAP prevention guideline, Journal of Critical Care, 2008"
+          },
+          {
+            "label": "Tools",
+            "value": "Python, matplotlib"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The problem",
+            "body": "VAP is one of the most common infections in the ICU. It lengthens ventilation and ICU stays and raises mortality and cost.\n\nMany of its risk factors are things the care team controls every shift: head-of-bed elevation, the suction system, subglottic drainage and oral care. Bedside staff rarely see them added up in one place."
+          },
+          {
+            "heading": "The approach",
+            "body": "I translated the guideline's recommendations and the clinical signs of VAP into rules a computer can apply, then built three versions to compare ways of presenting risk.\n\nEvery rule traces back to a specific recommendation, so a clinician can see why a patient scored the way they did."
+          }
+        ]
+      },
+      {
+        "type": "imageText",
+        "image": "/images/vap-report.png",
+        "alt": "Terminal output of the VAP tool showing a high-risk report with five clinical recommendations",
+        "heading": "What the care team sees",
+        "body": "For each patient, the tool prints a short report: the risk level, the score out of 20, the reason, and what to do next.\n\nFor this demo patient, 96 hours on the ventilator with a nasotracheal tube, a flat bed and signs of infection, it returns high risk and recommends starting subglottic drainage, raising the head of the bed to 45°, switching to closed suction, daily infection checks and considering a rotating bed."
+      },
+      {
+        "type": "image",
+        "image": "/images/vap-score-chart.png",
+        "alt": "Bar chart of the three risk bands with the patient score of 18 marked in the high-risk band",
+        "width": "normal"
+      },
+      {
+        "type": "highlight",
+        "heading": "Three ways to score the same patient",
+        "items": [
+          {
+            "title": "A decision tree",
+            "text": "Asks only the questions each branch needs, starting with chest imaging, then ventilation time, then fever, white cell count and oxygenation. Ends in one of five risk levels."
+          },
+          {
+            "title": "A 0–20 point score",
+            "text": "Adds points for risk factors such as nasotracheal intubation or a flat bed, and subtracts them for protective practices. Works for one patient or a batch."
+          },
+          {
+            "title": "A combined version",
+            "text": "Uses the point score with the decision tree's clearer report, an adult-only check and more specific recommendations."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "How the point score works",
+        "rows": [
+          {
+            "label": "Intubation route",
+            "text": "Nasotracheal tubes raise risk; orotracheal is the recommended route.",
+            "value": "+3 / −2"
+          },
+          {
+            "label": "Ventilation time",
+            "text": "More than 72 hours on the ventilator is the main threshold.",
+            "value": "+3"
+          },
+          {
+            "label": "Subglottic drainage",
+            "text": "After 72 hours, using it protects; skipping it adds risk.",
+            "value": "−2 / +2"
+          },
+          {
+            "label": "Head of bed",
+            "text": "45° or more protects; below 30° raises risk.",
+            "value": "−2 / +2"
+          },
+          {
+            "label": "Signs of infection",
+            "text": "Fever, leukocytosis and a new infiltrate on chest imaging.",
+            "value": "+2 / +2 / +3"
+          }
+        ],
+        "intro": "Risk factors add points and protective practices subtract them. 0–4 is low risk, 5–12 medium and 13–20 high.",
+        "note": "Example: a nasotracheally intubated patient ventilated for 96 hours with a flat bed, open suction and signs of infection scores 18 of 20, high risk."
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "What I learned",
+            "body": "Turning a guideline into code forces every vague phrase into a number, and each of those choices needs a source and a reason."
+          },
+          {
+            "heading": "Limitations",
+            "body": "The weights come from published guidance and were not fitted to or tested on patient data. It is an educational tool, not for clinical use, and an EHR version would need structured data feeds and validation first."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "View the code on GitHub",
+            "url": "https://github.com/mousaali24/Ventilator_Associated_Event",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "أداة قائمة على القواعد لتقدير خطر الالتهاب الرئوي المرتبط بجهاز التنفس الصناعي",
+    "cardTitle": "أداة تقدير خطر الالتهاب الرئوي المرتبط بالتنفس الصناعي",
+    "cardText": "أداة بلغة Python تحوّل إرشادات الوقاية في العناية المركزة إلى مستوى خطر وخطوات عملية.",
+    "tags": "Python · دعم القرار السريري",
+    "coverAlt": "تقرير أداة تقدير الخطر",
+    "summary": "أداة بلغة Python تحوّل إرشادات الوقاية المنشورة إلى مستوى خطر وخطوات عملية عند سرير المريض، مبنية على ما رأيته أخصائيًا للعلاج التنفسي في العناية المركزة للكبار والأطفال.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "المنطق السريري والتطوير بلغة Python، ضمن مشروع جماعي"
+          },
+          {
+            "label": "المقرر",
+            "value": "SI 542، جامعة ميشيغان"
+          },
+          {
+            "label": "المرجع العلمي",
+            "value": "الإرشادات الكندية للوقاية من الالتهاب الرئوي المرتبط بالتنفس الصناعي، 2008"
+          },
+          {
+            "label": "الأدوات",
+            "value": "Python، matplotlib"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "المشكلة",
+            "body": "يُعد هذا الالتهاب من أكثر العدوى شيوعًا في العناية المركزة، ويطيل مدة التنفس الصناعي والإقامة ويرفع الوفيات والتكلفة.\n\nكثير من عوامل خطره بيد الفريق المعالج في كل مناوبة: رفع رأس السرير، ونظام الشفط، وتصريف الإفرازات تحت المزمار، والعناية بالفم. ونادرًا ما يراها الفريق مجتمعة في مكان واحد."
+          },
+          {
+            "heading": "المنهجية",
+            "body": "حوّلت توصيات الإرشادات والعلامات السريرية إلى قواعد يطبقها الحاسوب، ثم بنيت ثلاث نسخ لمقارنة طرق عرض الخطر.\n\nكل قاعدة ترجع إلى توصية محددة، ليعرف الطبيب سبب حصول المريض على نتيجته."
+          }
+        ]
+      },
+      {
+        "type": "imageText",
+        "image": "/images/vap-report.png",
+        "alt": "مخرجات أداة تقدير الخطر تعرض تقريرًا بخطر مرتفع وخمس توصيات سريرية",
+        "heading": "ما يراه الفريق المعالج",
+        "body": "لكل مريض تطبع الأداة تقريرًا قصيرًا: مستوى الخطر، والنتيجة من 20، والسبب، والخطوة التالية.\n\nلهذا المريض التجريبي، 96 ساعة على التنفس الصناعي بأنبوب أنفي وسرير منبسط وعلامات عدوى، تكون النتيجة خطرًا مرتفعًا، وتوصي ببدء تصريف الإفرازات، ورفع رأس السرير إلى 45 درجة، والتحول إلى الشفط المغلق، والمتابعة اليومية لعلامات العدوى، والنظر في السرير الدوّار."
+      },
+      {
+        "type": "image",
+        "image": "/images/vap-score-chart.png",
+        "alt": "رسم بياني لمستويات الخطر الثلاثة مع نتيجة المريض 18 في مستوى الخطر المرتفع",
+        "width": "normal"
+      },
+      {
+        "type": "highlight",
+        "heading": "ثلاث طرق لتقييم المريض نفسه",
+        "items": [
+          {
+            "title": "شجرة قرار",
+            "text": "تطرح فقط الأسئلة التي يحتاجها كل فرع، بدءًا بصورة الصدر، ثم مدة التنفس الصناعي، ثم الحرارة وكريات الدم البيضاء والأكسجة، وتنتهي بأحد خمسة مستويات للخطر."
+          },
+          {
+            "title": "مقياس نقاط من 0 إلى 20",
+            "text": "يضيف نقاطًا لعوامل الخطر مثل التنبيب الأنفي أو السرير المنبسط، ويطرحها للممارسات الوقائية. يعمل لمريض واحد أو لمجموعة."
+          },
+          {
+            "title": "نسخة مدمجة",
+            "text": "تستخدم مقياس النقاط مع تقرير شجرة القرار الأوضح، وتحقق من أن المريض بالغ، وتقدم توصيات أدق."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "كيف يعمل مقياس النقاط",
+        "rows": [
+          {
+            "label": "طريق التنبيب",
+            "text": "الأنبوب الأنفي يرفع الخطر، والفموي هو الطريق الموصى به.",
+            "value": "+3 / −2"
+          },
+          {
+            "label": "مدة التنفس الصناعي",
+            "text": "أكثر من 72 ساعة هي العتبة الأساسية.",
+            "value": "+3"
+          },
+          {
+            "label": "تصريف الإفرازات",
+            "text": "بعد 72 ساعة يحمي استخدامه، وإهماله يزيد الخطر.",
+            "value": "−2 / +2"
+          },
+          {
+            "label": "رأس السرير",
+            "text": "45 درجة أو أكثر يحمي، وأقل من 30 يرفع الخطر.",
+            "value": "−2 / +2"
+          },
+          {
+            "label": "علامات العدوى",
+            "text": "الحمى، وارتفاع كريات الدم البيضاء، وارتشاح جديد في صورة الصدر.",
+            "value": "+2 / +2 / +3"
+          }
+        ],
+        "intro": "عوامل الخطر تضيف نقاطًا والممارسات الوقائية تطرحها. من 0 إلى 4 خطر منخفض، ومن 5 إلى 12 متوسط، ومن 13 إلى 20 مرتفع.",
+        "note": "مثال: مريض بأنبوب أنفي على التنفس الصناعي 96 ساعة، بسرير منبسط وشفط مفتوح وعلامات عدوى، يحصل على 18 من 20، أي خطر مرتفع."
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "ما تعلمته",
+            "body": "تحويل الإرشادات إلى برمجة يجبرك على تحويل كل عبارة غامضة إلى رقم، وكل اختيار من هذه يحتاج إلى مصدر وسبب."
+          },
+          {
+            "heading": "القيود",
+            "body": "الأوزان مأخوذة من إرشادات منشورة ولم تُختبر على بيانات مرضى. هي أداة تعليمية وليست للاستخدام السريري، وأي نسخة داخل السجل الصحي الإلكتروني تحتاج إلى بيانات منظمة وتحقق علمي أولًا."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "عرض الشيفرة على GitHub",
+            "url": "https://github.com/mousaali24/Ventilator_Associated_Event",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

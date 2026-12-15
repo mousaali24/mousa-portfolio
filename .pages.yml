@@ -1,0 +1,277 @@
+# Pages CMS configuration: this file defines the admin panel at app.pagescms.org.
+# Every page is a list of "sections" you can add, reorder or delete.
+
+media:
+  - name: images
+    label: Images
+    input: public/images
+    output: /images
+    categories: [image]
+    rename: safe
+  - name: files
+    label: Files (PDFs, reports)
+    input: public/files
+    output: /files
+    categories: [document]
+    rename: safe
+
+content:
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    fields:
+      - name: name
+        label: Your name
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: tagline
+        label: Short tagline (browser tab)
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: description
+        label: Search and share description
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - { name: photo, label: Profile photo, type: image }
+      - { name: email, label: Email, type: string }
+      - name: resume
+        label: Resume (PDF)
+        type: file
+        options:
+          media: files
+      - { name: calendly, label: Booking link (Calendly), type: string }
+      - { name: linkedin, label: LinkedIn URL, type: string }
+      - { name: github, label: GitHub URL, type: string }
+      - name: contactHeading
+        label: Contact band heading
+        type: object
+        fields:
+          - { name: en, label: English, type: string }
+          - { name: ar, label: Arabic, type: string }
+      - name: contactText
+        label: Contact band text
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+      - name: projectsIntro
+        label: Intro on the All projects page
+        type: object
+        fields:
+          - { name: en, label: English, type: text }
+          - { name: ar, label: Arabic, type: text }
+
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.json
+    fields:
+      - name: en
+        label: English
+        type: object
+        fields:
+          - { name: headline, label: Headline, type: string }
+          - { name: bio, label: Short bio, type: text }
+          - { name: photo, label: Photo (leave empty to use the site photo), type: image }
+          - { name: photoAlt, label: Photo description, type: string }
+          - &sections
+            name: sections
+            label: Page sections
+            description: Add, reorder or delete sections. Body text supports **bold**, [links](https://example.com) and "- " bullet lines.
+            type: block
+            list: true
+            blockKey: type
+            blocks:
+              - name: text
+                label: Text
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Text, type: text }
+                  - { name: anchor, label: Anchor id (optional, for menu links), type: string }
+              - name: columns
+                label: Text columns (2–3 side by side)
+                fields:
+                  - name: items
+                    label: Columns
+                    type: object
+                    list: true
+                    fields:
+                      - { name: heading, label: Heading, type: string }
+                      - { name: body, label: Text, type: text }
+              - name: image
+                label: Image
+                fields:
+                  - { name: image, label: Image, type: image }
+                  - { name: alt, label: Image description (for screen readers), type: string }
+                  - { name: caption, label: Caption (optional), type: string }
+                  - name: width
+                    label: Width
+                    type: select
+                    options:
+                      values: [normal, wide]
+              - name: imageText
+                label: Image beside text
+                fields:
+                  - { name: image, label: Image, type: image }
+                  - { name: alt, label: Image description, type: string }
+                  - { name: heading, label: Heading, type: string }
+                  - { name: body, label: Text, type: text }
+                  - name: imageSide
+                    label: Image side
+                    type: select
+                    options:
+                      values: [start, end]
+              - name: gallery
+                label: Gallery (images with short text)
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: intro, label: Intro text, type: text }
+                  - name: items
+                    label: Items
+                    type: object
+                    list: true
+                    fields:
+                      - { name: image, label: Image, type: image }
+                      - { name: alt, label: Image description, type: string }
+                      - { name: title, label: Title, type: string }
+                      - { name: text, label: Text, type: text }
+              - name: highlight
+                label: Highlight box (key points)
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: intro, label: Intro text, type: text }
+                  - name: items
+                    label: Points
+                    type: object
+                    list: true
+                    fields:
+                      - { name: title, label: Title, type: string }
+                      - { name: text, label: Text, type: text }
+              - name: table
+                label: Table (label, description, value)
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: intro, label: Intro text, type: text }
+                  - name: rows
+                    label: Rows
+                    type: object
+                    list: true
+                    fields:
+                      - { name: label, label: Label, type: string }
+                      - { name: text, label: Description, type: string }
+                      - { name: value, label: Value, type: string }
+                  - { name: note, label: Note under the table, type: string }
+              - name: list
+                label: List (experience, contributions, talks, awards…)
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: anchor, label: Anchor id (optional, e.g. experience), type: string }
+                  - name: items
+                    label: Entries
+                    type: object
+                    list: true
+                    fields:
+                      - { name: date, label: Date, type: string }
+                      - { name: title, label: Title, type: string }
+                      - { name: subtitle, label: Organization or subtitle, type: string }
+                      - { name: text, label: Description, type: text }
+                      - { name: link, label: Link (optional), type: string }
+                      - { name: image, label: Image (optional), type: image }
+                      - { name: alt, label: Image description, type: string }
+              - name: meta
+                label: Project facts (role, course, tools…)
+                fields:
+                  - name: items
+                    label: Facts
+                    type: object
+                    list: true
+                    fields:
+                      - { name: label, label: Label, type: string }
+                      - { name: value, label: Value, type: string }
+              - name: buttons
+                label: Buttons and links
+                fields:
+                  - name: items
+                    label: Buttons
+                    type: object
+                    list: true
+                    fields:
+                      - { name: label, label: Button text, type: string }
+                      - { name: url, label: Link (https://… or /files/…), type: string }
+                      - name: style
+                        label: Style
+                        type: select
+                        options:
+                          values: [primary, secondary]
+              - name: embed
+                label: Embed (Tableau, YouTube, PDF, prototype)
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: url, label: Link to embed, type: string }
+                  - { name: height, label: Height in pixels, type: number }
+              - name: quote
+                label: Quote
+                fields:
+                  - { name: text, label: Quote, type: text }
+                  - { name: cite, label: Who said it, type: string }
+              - name: projects
+                label: Project cards
+                fields:
+                  - { name: heading, label: Heading, type: string }
+                  - { name: count, label: How many to show, type: number }
+                  - { name: featuredOnly, label: Only featured projects, type: boolean }
+                  - { name: showAllLink, label: Show "See all projects" link, type: boolean }
+      - name: ar
+        label: Arabic
+        type: object
+        fields:
+          - { name: headline, label: Headline, type: string }
+          - { name: bio, label: Short bio, type: text }
+          - { name: photo, label: Photo (leave empty to use the site photo), type: image }
+          - { name: photoAlt, label: Photo description, type: string }
+          - *sections
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{fields.slug}.json"
+    view:
+      fields: [slug, order, featured, published]
+      sort: [order]
+    fields:
+      - { name: slug, label: URL name (e.g. my-project), type: string, required: true }
+      - { name: order, label: Order (1 shows first), type: number }
+      - { name: published, label: Published, type: boolean, default: true }
+      - { name: featured, label: Feature on the home page, type: boolean }
+      - { name: cover, label: Card image, type: image }
+      - name: en
+        label: English
+        type: object
+        fields:
+          - { name: title, label: Page title, type: string }
+          - { name: cardTitle, label: Card title (short), type: string }
+          - { name: cardText, label: Card text, type: text }
+          - { name: tags, label: Card tags (e.g. Python · Tableau), type: string }
+          - { name: coverAlt, label: Card image description, type: string }
+          - { name: summary, label: Intro paragraph, type: text }
+          - *sections
+      - name: ar
+        label: Arabic (leave empty to show English)
+        type: object
+        fields:
+          - { name: title, label: Page title, type: string }
+          - { name: cardTitle, label: Card title (short), type: string }
+          - { name: cardText, label: Card text, type: text }
+          - { name: tags, label: Card tags, type: string }
+          - { name: coverAlt, label: Card image description, type: string }
+          - { name: summary, label: Intro paragraph, type: text }
+          - *sections

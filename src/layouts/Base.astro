@@ -1,0 +1,82 @@
+---
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/500.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '../styles/global.css';
+import { getSite, href, UI } from '../lib/data.js';
+
+const { lang = 'en', title, description, altPath = '/', image } = Astro.props;
+const site = getSite();
+const t = UI[lang];
+const other = lang === 'en' ? 'ar' : 'en';
+const name = site.name?.[lang] || site.name?.en;
+const pageTitle = title ? `${title} | ${name}` : `${name} | ${site.tagline?.[lang] || ''}`;
+const desc = description || site.description?.[lang] || '';
+const canonical = new URL(Astro.url.pathname, Astro.site || 'https://example.com').href;
+const ogImage = new URL(image || site.photo || '/images/mousa-alhazmi.jpg', Astro.site || 'https://example.com').href;
+const enPath = href('en', altPath);
+const arPath = href('ar', altPath);
+---
+<!doctype html>
+<html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL(enPath, Astro.site || 'https://example.com').href} />
+    <link rel="alternate" hreflang="ar" href={new URL(arPath, Astro.site || 'https://example.com').href} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={lang === 'ar' ? 'ar_SA' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0E6B47" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={href(lang, '/')}>{name}</a>
+        <nav class="nav" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Main'}>
+          <a href={href(lang, '/projects/')}>{t.projects}</a>
+          <a href={href(lang, '/') + '#experience'}>{t.experience}</a>
+          <a href="#contact">{t.contact}</a>
+          <a class="lang-switch" href={href(other, altPath)} lang={other} hreflang={other} aria-label={t.switchAria} data-lang={other}>{t.switchLabel}</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <section class="contact on-dark" id="contact">
+      <div class="wrap">
+        <div>
+          <h2>{site.contactHeading?.[lang]}</h2>
+          {site.contactText?.[lang] && <p>{site.contactText[lang]}</p>}
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href={`mailto:${site.email}`}>{t.email}</a>
+          {site.resume && <a class="btn btn-secondary" href={site.resume} download>{t.resume}</a>}
+          {site.calendly && <a class="btn btn-secondary" href={site.calendly} target="_blank" rel="noopener">{t.book}</a>}
+          {site.linkedin && <a class="btn btn-secondary" href={site.linkedin} target="_blank" rel="noopener">{t.linkedin}</a>}
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="wrap">© {new Date().getFullYear()} {name}</div>
+    </footer>
+    <script is:inline>
+      // Remember the reader's language choice.
+      document.querySelectorAll('.lang-switch').forEach(function (a) {
+        a.addEventListener('click', function () { try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {} });
+      });
+    </script>
+  </body>
+</html>

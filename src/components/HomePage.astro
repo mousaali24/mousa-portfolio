@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocks from './Blocks.astro';
+import { getHome, getSite, UI } from '../lib/data.js';
+const { lang } = Astro.props;
+const h = getHome(lang);
+const site = getSite();
+const t = UI[lang];
+// Sections alternate between white and a soft band so each reads as its own screen.
+const sections = h.sections || [];
+---
+<Base lang={lang} altPath="/">
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-name">{site.name?.[lang]}</p>
+        <h1>{h.headline}</h1>
+        {h.bio && <p class="hero-bio">{h.bio}</p>}
+        <div class="btns">
+          <a class="btn btn-primary" href={`mailto:${site.email}`}>{t.email}</a>
+          {site.resume && <a class="btn btn-secondary" href={site.resume} download>{t.resume}</a>}
+        </div>
+      </div>
+      {(h.photo || site.photo) && <div class="hero-photo"><img src={h.photo || site.photo} alt={h.photoAlt || ''} width="340" height="340" /></div>}
+    </section>
+  </div>
+  {sections.map((s, i) => (
+    <div class={i % 2 === 0 ? 'band' : ''}>
+      <div class="wrap section">
+        <Blocks blocks={[s]} lang={lang} />
+      </div>
+    </div>
+  ))}
+</Base>

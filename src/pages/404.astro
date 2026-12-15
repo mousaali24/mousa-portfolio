@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { UI } from '../lib/data.js';
+const t = UI.en;
+---
+<Base lang="en" title={t.notFound}>
+  <div class="wrap section">
+    <h1 class="section-title">{t.notFound}</h1>
+    <p class="block-intro">{t.notFoundText}</p>
+    <div class="btns"><a class="btn btn-primary" href="/projects/">{t.allProjects}</a><a class="btn btn-secondary" href="/">{t.home}</a></div>
+  </div>
+</Base>

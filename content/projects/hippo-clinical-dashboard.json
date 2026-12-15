@@ -1,0 +1,203 @@
+{
+  "slug": "hippo-clinical-dashboard",
+  "order": 2,
+  "featured": true,
+  "published": true,
+  "cover": "/images/hippo-dashboard.png",
+  "en": {
+    "title": "An explainable AI checklist for remote specialist consultations",
+    "cardTitle": "AI-assisted dashboard for remote consultations",
+    "cardText": "Clinical product lead at Hippo Tech, with physician usability testing.",
+    "tags": "Product · UX research",
+    "coverAlt": "Hippo specialist consult dashboard",
+    "summary": "At Hippo Tech, I helped turn a static physician dashboard into an interactive decision-support prototype that connects on-site clinicians with remote specialists.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Clinical product lead"
+          },
+          {
+            "label": "Company",
+            "value": "Hippo Tech, Ann Arbor"
+          },
+          {
+            "label": "Dates",
+            "value": "Jan 2026 – Now"
+          },
+          {
+            "label": "Methods",
+            "value": "Physician interviews, usability testing, iterative prototyping"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The challenge",
+            "body": "In rural and underserved settings, an on-site clinician often needs a remote specialist to decide quickly. The specialist needs the right patient data, in the order a physician thinks, without hunting for it."
+          },
+          {
+            "heading": "What I did",
+            "body": "I reworked the dashboard around clinical workflow, then designed a contextual AI checklist that sits beside the video and vital signs. It appears when vitals cross a threshold, suggests what to check next, and explains why."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/hippo-dashboard.png",
+        "alt": "Redesigned Hippo specialist consult screen with live video, vitals, a cough test and live translation, shown with a sample patient",
+        "width": "wide"
+      },
+      {
+        "type": "imageText",
+        "image": "/images/hippo-initial-design.png",
+        "alt": "The initial static dashboard design before the redesign",
+        "heading": "Where it started",
+        "body": "The first version was a static summary page: useful data, but organized differently from how physicians work through a case.\n\nThe redesign puts the live consult at the center, keeps vitals visible with abnormal values flagged, and adds a cough test and live translation for multilingual visits."
+      },
+      {
+        "type": "highlight",
+        "heading": "Design principles",
+        "items": [
+          {
+            "title": "The physician stays in control",
+            "text": "Every suggestion can be marked done or dismissed. The AI assists the decision and never makes it."
+          },
+          {
+            "title": "Every suggestion explains itself",
+            "text": "A visible trigger and a short reason accompany each prompt, so the physician can judge it rather than trust it blindly."
+          },
+          {
+            "title": "Accessible by default",
+            "text": "Readable type and contrast, a clear information hierarchy, and layouts that support different working styles."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "What testing showed",
+            "body": "Physicians found the design organized and saw the checklist as a cognitive aid rather than a directive. They differed on whether it should be visible from the start, so the next version makes it collapsible and physician-controlled."
+          },
+          {
+            "heading": "What comes next",
+            "body": "More physician testing with task time and alert detection as measures, and a documented handoff of design specifications and usability findings to engineering."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Ask me about this project",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "قائمة تحقق ذكية قابلة للتفسير للاستشارات التخصصية عن بُعد",
+    "cardTitle": "لوحة سريرية مدعومة بالذكاء الاصطناعي للاستشارات عن بُعد",
+    "cardText": "قائد المنتج السريري في Hippo Tech، مع اختبار قابلية الاستخدام مع الأطباء.",
+    "tags": "تطوير المنتج · أبحاث تجربة المستخدم",
+    "coverAlt": "لوحة الاستشارة التخصصية",
+    "summary": "في Hippo Tech ساهمت في تحويل لوحة معلومات ثابتة للأطباء إلى نموذج أولي تفاعلي لدعم القرار يربط الأطباء في الموقع بالاستشاريين عن بُعد.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "قائد المنتج السريري"
+          },
+          {
+            "label": "الشركة",
+            "value": "Hippo Tech، آن آربر"
+          },
+          {
+            "label": "الفترة",
+            "value": "يناير 2026 – الآن"
+          },
+          {
+            "label": "المنهجية",
+            "value": "مقابلات مع أطباء، واختبار قابلية الاستخدام، ونماذج أولية متكررة"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "التحدي",
+            "body": "في المناطق الريفية والمحرومة، يحتاج الطبيب في الموقع غالبًا إلى استشاري عن بُعد ليقرر بسرعة. والاستشاري يحتاج البيانات الصحيحة بالترتيب الذي يفكر به الطبيب، دون أن يبحث عنها."
+          },
+          {
+            "heading": "ما قمت به",
+            "body": "أعدت تنظيم اللوحة حول سير العمل السريري، ثم صممت قائمة تحقق ذكية تظهر بجانب الفيديو والعلامات الحيوية عند تجاوزها حدًا معينًا، وتقترح ما يجب فحصه لاحقًا وتشرح السبب."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/hippo-dashboard.png",
+        "alt": "شاشة الاستشارة التخصصية بعد إعادة التصميم، مع الفيديو والعلامات الحيوية واختبار السعال والترجمة الفورية لمريض تجريبي",
+        "width": "wide"
+      },
+      {
+        "type": "imageText",
+        "image": "/images/hippo-initial-design.png",
+        "alt": "التصميم الأول الثابت للوحة قبل إعادة التصميم",
+        "heading": "نقطة البداية",
+        "body": "كانت النسخة الأولى صفحة ملخص ثابتة: بيانات مفيدة، لكنها مرتبة بطريقة تختلف عن تفكير الطبيب في الحالة.\n\nإعادة التصميم تضع الاستشارة المباشرة في المركز، وتُبقي العلامات الحيوية ظاهرة مع تمييز القيم غير الطبيعية، وتضيف اختبار السعال والترجمة الفورية للزيارات متعددة اللغات."
+      },
+      {
+        "type": "highlight",
+        "heading": "مبادئ التصميم",
+        "items": [
+          {
+            "title": "القرار للطبيب",
+            "text": "يمكن تأكيد كل اقتراح أو تجاهله. الذكاء الاصطناعي يساعد في القرار ولا يتخذه."
+          },
+          {
+            "title": "كل اقتراح يشرح نفسه",
+            "text": "يرافق كل تنبيه سببه الواضح، ليحكم عليه الطبيب لا أن يثق به دون تفكير."
+          },
+          {
+            "title": "سهولة الوصول أساس",
+            "text": "خط وتباين مقروءان، وتسلسل واضح للمعلومات، وتخطيط يناسب أساليب العمل المختلفة."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "ما أظهره الاختبار",
+            "body": "رأى الأطباء التصميم منظمًا، واعتبروا قائمة التحقق أداة مساعدة للتفكير لا أوامر. واختلفوا في ظهورها منذ البداية، لذا تجعلها النسخة التالية قابلة للطي وتحت تحكم الطبيب."
+          },
+          {
+            "heading": "الخطوة التالية",
+            "body": "مزيد من الاختبار مع الأطباء بقياس زمن المهام ورصد التنبيهات، وتسليم موثق لمواصفات التصميم ونتائج الاختبار إلى فريق الهندسة."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "اسألني عن هذا المشروع",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

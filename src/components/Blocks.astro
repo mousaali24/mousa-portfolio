@@ -1,0 +1,122 @@
+---
+// Renders a list of page sections ("blocks") edited in Pages CMS.
+// Each block has a `type`. Unknown types are skipped, so an empty or half-filled block never breaks the page.
+import { rich, plain } from '../lib/text.js';
+import { getProjects, pick, href, UI } from '../lib/data.js';
+import ProjectCard from './ProjectCard.astro';
+
+const { blocks = [], lang = 'en', wrap = false } = Astro.props;
+const t = UI[lang];
+
+function embedSrc(url) {
+  if (!url) return '';
+  const yt = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
+  if (yt) return `https://www.youtube-nocookie.com/embed/${yt[1]}`;
+  if (/public\.tableau\.com\/views\//.test(url) && !/:embed=/.test(url)) return url + (url.includes('?') ? '&' : '?') + ':embed=y&:showVizHome=no';
+  return url;
+}
+const projects = getProjects();
+---
+{(blocks || []).filter((b) => b && b.type).map((b) => {
+  const id = b.anchor || undefined;
+  if (b.type === 'meta') return (
+    <dl class="meta block" id={id}>
+      {(b.items || []).map((i) => <div><dt>{i.label}</dt><dd set:html={plain(i.value)} /></div>)}
+    </dl>
+  );
+  if (b.type === 'text') return (
+    <section class="block prose" id={id}>
+      {b.heading && <h2>{b.heading}</h2>}
+      <div class="rich" set:html={rich(b.body)} />
+    </section>
+  );
+  if (b.type === 'columns') return (
+    <div class="block columns" id={id}>
+      {(b.items || []).map((c) => <section>{c.heading && <h2>{c.heading}</h2>}<div class="rich" set:html={rich(c.body)} /></section>)}
+    </div>
+  );
+  if (b.type === 'image' && b.image) return (
+    <figure class={`block figure ${b.width || 'normal'}`} id={id}>
+      <img src={b.image} alt={b.alt || ''} loading="lazy" decoding="async" />
+      {b.caption && <figcaption>{b.caption}</figcaption>}
+    </figure>
+  );
+  if (b.type === 'imageText') return (
+    <div class={`block image-text ${b.imageSide === 'end' ? 'end' : ''}`} id={id}>
+      {b.image && <div class="it-media"><img src={b.image} alt={b.alt || ''} loading="lazy" decoding="async" /></div>}
+      <section class="it-text">{b.heading && <h2>{b.heading}</h2>}<div class="rich" set:html={rich(b.body)} /></section>
+    </div>
+  );
+  if (b.type === 'gallery') return (
+    <section class="block" id={id}>
+      {b.heading && <h2 class="block-title">{b.heading}</h2>}
+      {b.intro && <div class="block-intro rich" set:html={rich(b.intro)} />}
+      <div class="gallery">
+        {(b.items || []).map((g) => <div>{g.image && <img src={g.image} alt={g.alt || ''} loading="lazy" decoding="async" />}{g.title && <h3>{g.title}</h3>}{g.text && <div class="rich" set:html={rich(g.text)} />}</div>)}
+      </div>
+    </section>
+  );
+  if (b.type === 'highlight') return (
+    <section class="block highlight" id={id}>
+      {b.heading && <h2 class="block-title">{b.heading}</h2>}
+      {b.intro && <div class="block-intro rich" set:html={rich(b.intro)} />}
+      <div class="items">
+        {(b.items || []).map((i) => <div>{i.title && <h3>{i.title}</h3>}<div class="rich" set:html={rich(i.text)} /></div>)}
+      </div>
+    </section>
+  );
+  if (b.type === 'table') return (
+    <section class="block" id={id}>
+      {b.heading && <h2 class="block-title">{b.heading}</h2>}
+      {b.intro && <div class="block-intro rich" set:html={rich(b.intro)} />}
+      <div class="table-rows">
+        {(b.rows || []).map((r) => <div><span class="t-label">{r.label}</span><span set:html={plain(r.text)} /><span class="t-value"><bdi dir="ltr">{r.value}</bdi></span></div>)}
+      </div>
+      {b.note && <p class="note">{b.note}</p>}
+    </section>
+  );
+  if (b.type === 'list') return (
+    <section class="block" id={id}>
+      {b.heading && <h2 class="section-title">{b.heading}</h2>}
+      <div class="list-items">
+        {(b.items || []).map((i) => (
+          <div>
+            <span class="l-date">{i.date}</span>
+            <div>
+              {i.link ? <h3><a href={/^\/(?!files|images)/.test(i.link) ? href(lang, i.link) : i.link} target={/^https?:/.test(i.link) ? '_blank' : undefined} rel="noopener">{i.title}</a></h3> : <h3>{i.title}</h3>}
+              {i.subtitle && <p class="l-sub">{i.subtitle}</p>}
+              {i.text && <div class="rich" set:html={rich(i.text)} />}
+              {i.image && <img src={i.image} alt={i.alt || ''} loading="lazy" decoding="async" />}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+  if (b.type === 'buttons') return (
+    <div class="block btns" id={id}>
+      {(b.items || []).filter((x) => x.label && x.url).map((x, n) => <a class={`btn ${x.style === 'secondary' || (n > 0 && x.style !== 'primary') ? 'btn-secondary' : 'btn-primary'}`} href={x.url.startsWith('/') && !x.url.startsWith('/files') && !x.url.startsWith('/images') ? href(lang, x.url) : x.url} target={/^https?:/.test(x.url) ? '_blank' : undefined} rel="noopener">{x.label}</a>)}
+    </div>
+  );
+  if (b.type === 'embed' && b.url) return (
+    <section class="block" id={id}>
+      {b.heading && <h2 class="block-title">{b.heading}</h2>}
+      <div class="embed"><iframe src={embedSrc(b.url)} title={b.heading || b.title || 'Embedded content'} style={`height:${b.height || 600}px`} loading="lazy" allowfullscreen></iframe></div>
+    </section>
+  );
+  if (b.type === 'quote' && b.text) return (
+    <blockquote class="block quote" id={id}><p>{b.text}</p>{b.cite && <footer>{b.cite}</footer>}</blockquote>
+  );
+  if (b.type === 'projects') {
+    const list = b.featuredOnly === false ? projects : projects.filter((p) => p.featured);
+    const shown = list.slice(0, b.count || list.length);
+    return (
+      <section class="block" id={id || 'projects'}>
+        {b.heading && <h2 class="section-title">{b.heading}</h2>}
+        <div class="cards">{shown.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
+        {b.showAllLink !== false && <a class="see-all" href={href(lang, '/projects/')}>{t.seeAll}</a>}
+      </section>
+    );
+  }
+  return null;
+})}

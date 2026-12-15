@@ -1,0 +1,265 @@
+{
+  "slug": "silent-signals",
+  "order": 5,
+  "featured": false,
+  "published": true,
+  "cover": "/images/silent-signals-cover.png",
+  "en": {
+    "title": "Silent Signals: a new way to watch every patient in the ED waiting room",
+    "cardTitle": "Silent Signals: watching every ED waiting-room patient",
+    "cardText": "An original pitch for a risk score built from data the emergency department already collects.",
+    "tags": "Innovation pitch · health policy",
+    "coverAlt": "Silent Signals cover",
+    "summary": "After triage, patients waiting for a bed get no continuous monitoring. I designed and pitched an original idea to close that gap: a risk score built from data the emergency department already collects. To test whether it was the best answer, I benchmarked it against three established alternatives.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Creator and presenter, solo project"
+          },
+          {
+            "label": "Year",
+            "value": "2026"
+          },
+          {
+            "label": "Format",
+            "value": "Innovation pitch"
+          },
+          {
+            "label": "Methods",
+            "value": "Evidence review; comparison on cost, effectiveness, speed, equity and privacy"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The gap",
+            "body": "45% of early deteriorations among admitted ED boarders happen while they are still in the ED (Rizer et al., 2026). Yet the early warning score is calculated once at triage and never updated for patients in the waiting room."
+          },
+          {
+            "heading": "Why current tools miss it",
+            "body": "Sepsis prediction tools such as Duke's Sepsis Watch start only after admission and need lab results. Computer-vision monitoring needs patients to enroll and dedicated cameras. Low-acuity waiting patients fall between all of them."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/silent-signals-problem.png",
+        "alt": "ED patient journey: after triage the early warning score is never updated while patients wait, and deterioration can go unseen",
+        "width": "wide"
+      },
+      {
+        "type": "highlight",
+        "heading": "My idea: the Silent Signals Score",
+        "items": [
+          {
+            "title": "What it reads",
+            "text": "How the patient interacts with the check-in tablet, a 30-minute nurse observation of phone engagement, and standard triage vital signs."
+          },
+          {
+            "title": "What it produces",
+            "text": "A Green / Amber / Red score refreshed every 30 minutes, which also predicts who will need admission so a bed can be requested earlier."
+          },
+          {
+            "title": "What happens next",
+            "text": "Amber and Red trigger standing orders and a bed pre-alert. The nurse keeps the final call, and every alert is documented for audit."
+          }
+        ],
+        "intro": "A predictive model that reuses signals the ED already generates, so every waiting patient is watched continuously without new hardware."
+      },
+      {
+        "type": "image",
+        "image": "/images/silent-signals-score.png",
+        "alt": "How the Silent Signals Score works: check-in biometrics, phone engagement and triage vitals feed a predictive model that returns a green, yellow or red risk score every 30 minutes, each with a required nurse action",
+        "width": "wide"
+      },
+      {
+        "type": "table",
+        "heading": "How it compares with three established options",
+        "rows": [
+          {
+            "label": "Wearables for every waiting patient",
+            "text": "Wireless sensors stream vitals to a dashboard. Proven feasible, but biosensor systems cost $500K–$2M.",
+            "value": "Higher cost"
+          },
+          {
+            "label": "Clinicians in the waiting room",
+            "text": "A provider in triage plus a waiting-room nurse. Cuts patients who leave unseen from 5% to 1%, but needs new hires during a nursing shortage and weakens during surges.",
+            "value": "Staffing-dependent"
+          },
+          {
+            "label": "Pay for waiting-room safety",
+            "text": "Extend CMS's emergency care timeliness measure. Reaches every hospital, but rulemaking takes years and can reward charting over care.",
+            "value": "Slow, indirect"
+          }
+        ]
+      },
+      {
+        "type": "highlight",
+        "heading": "Why the Silent Signals Score is the best option",
+        "items": [
+          {
+            "title": "Best coverage per dollar",
+            "text": "Continuous scoring for every waiting patient at a fraction of the cost of wearables, with no new hires."
+          },
+          {
+            "title": "Fastest to test",
+            "text": "It is software only, so a six-month pilot can produce the evidence it still needs."
+          },
+          {
+            "title": "Works with the others",
+            "text": "Red alerts route to a waiting-room nurse, and its results could feed a future safety measure."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "The risk I am planning for",
+        "body": "The idea has the least evidence so far, and a real equity risk: older, low-vision, non-English-speaking or disabled patients may use a tablet slowly for reasons unrelated to illness. Before any scale-up, I would validate it separately by age, language and disability, with clear notice and consent for behavioral data."
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Ask me about this idea",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "الإشارات الصامتة: طريقة جديدة لمراقبة كل مريض في غرفة انتظار الطوارئ",
+    "cardTitle": "الإشارات الصامتة: مراقبة كل منتظر في الطوارئ",
+    "cardText": "فكرة مبتكرة لمؤشر خطر مبني على بيانات يجمعها قسم الطوارئ أصلًا.",
+    "tags": "عرض ابتكاري · سياسات صحية",
+    "coverAlt": "غلاف الإشارات الصامتة",
+    "summary": "بعد الفرز، لا يحظى المرضى المنتظرون لسرير بأي مراقبة مستمرة. صممت فكرة مبتكرة وقدمتها لسد هذه الفجوة: مؤشر خطر مبني على بيانات يجمعها قسم الطوارئ أصلًا. ولأتحقق من أنها الحل الأفضل، قارنتها بثلاثة بدائل معروفة.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "صاحب الفكرة ومقدمها، مشروع فردي"
+          },
+          {
+            "label": "العام",
+            "value": "2026"
+          },
+          {
+            "label": "النوع",
+            "value": "عرض فكرة ابتكارية"
+          },
+          {
+            "label": "المنهجية",
+            "value": "مراجعة الأدلة، والمقارنة من حيث التكلفة والفعالية والسرعة والعدالة والخصوصية"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "الفجوة",
+            "body": "45% من حالات التدهور المبكر لدى المرضى المقبولين والمحتجزين في الطوارئ تحدث وهم لا يزالون في القسم. ومع ذلك يُحسب مؤشر الإنذار المبكر مرة واحدة عند الفرز ولا يُحدَّث للمرضى في غرفة الانتظار."
+          },
+          {
+            "heading": "لماذا لا تلتقطها الأدوات الحالية",
+            "body": "أدوات التنبؤ بالإنتان تبدأ بعد الدخول فقط وتحتاج إلى نتائج مخبرية، والمراقبة بالرؤية الحاسوبية تتطلب تسجيل المرضى وكاميرات مخصصة. ويقع المرضى منخفضو الحدة في غرفة الانتظار بين كل هذه الأدوات."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/silent-signals-problem.png",
+        "alt": "رحلة المريض في الطوارئ: بعد الفرز لا يُحدَّث مؤشر الإنذار المبكر أثناء الانتظار وقد يمر التدهور دون ملاحظة",
+        "width": "wide"
+      },
+      {
+        "type": "highlight",
+        "heading": "فكرتي: مؤشر الإشارات الصامتة",
+        "items": [
+          {
+            "title": "ما يقرؤه",
+            "text": "طريقة تفاعل المريض مع جهاز التسجيل اللوحي، وملاحظة الممرض لاستخدامه الهاتف كل 30 دقيقة، والعلامات الحيوية المعتادة عند الفرز."
+          },
+          {
+            "title": "ما ينتجه",
+            "text": "مؤشرًا أخضر وأصفر وأحمر يُحدَّث كل 30 دقيقة، ويتنبأ أيضًا بمن سيحتاج إلى الدخول ليُطلب السرير مبكرًا."
+          },
+          {
+            "title": "ما يحدث بعده",
+            "text": "اللونان الأصفر والأحمر يفعّلان أوامر قائمة وتنبيهًا مسبقًا لحجز سرير. القرار الأخير للممرض، وكل تنبيه يوثَّق للمراجعة."
+          }
+        ],
+        "intro": "نموذج تنبؤي يعيد استخدام إشارات يولّدها قسم الطوارئ أصلًا، فيُراقَب كل مريض منتظر باستمرار دون أجهزة جديدة."
+      },
+      {
+        "type": "image",
+        "image": "/images/silent-signals-score.png",
+        "alt": "كيف يعمل مؤشر الإشارات الصامتة: بيانات التسجيل وتفاعل الهاتف والعلامات الحيوية تدخل نموذجًا تنبؤيًا يعطي مؤشرًا أخضر أو أصفر أو أحمر كل 30 دقيقة مع إجراء مطلوب من الممرض",
+        "width": "wide"
+      },
+      {
+        "type": "table",
+        "heading": "مقارنته بثلاثة خيارات معروفة",
+        "rows": [
+          {
+            "label": "أجهزة قابلة للارتداء لكل منتظر",
+            "text": "حساسات لاسلكية ترسل العلامات الحيوية إلى لوحة. مجدية عمليًا، لكن تكلفتها بين 500 ألف ومليوني دولار.",
+            "value": "تكلفة أعلى"
+          },
+          {
+            "label": "كوادر سريرية في غرفة الانتظار",
+            "text": "مقدم رعاية عند الفرز وممرض للانتظار. يخفض من يغادرون دون فحص من 5% إلى 1%، لكنه يتطلب توظيفًا في ظل نقص التمريض ويضعف وقت الذروة.",
+            "value": "يعتمد على الكوادر"
+          },
+          {
+            "label": "ربط سلامة الانتظار بالمدفوعات",
+            "text": "توسيع مقياس CMS لتوقيت رعاية الطوارئ. يصل إلى كل مستشفى، لكن التشريع يستغرق سنوات وقد يكافئ التوثيق بدل الرعاية.",
+            "value": "بطيء وغير مباشر"
+          }
+        ]
+      },
+      {
+        "type": "highlight",
+        "heading": "لماذا مؤشر الإشارات الصامتة هو الخيار الأفضل",
+        "items": [
+          {
+            "title": "أوسع تغطية بأقل تكلفة",
+            "text": "مراقبة مستمرة لكل منتظر بجزء من تكلفة الأجهزة القابلة للارتداء، ودون توظيف جديد."
+          },
+          {
+            "title": "الأسرع في التجربة",
+            "text": "هو برمجي بالكامل، لذا يمكن لتجربة مدتها ستة أشهر أن تنتج الأدلة التي ما زال يحتاجها."
+          },
+          {
+            "title": "يتكامل مع غيره",
+            "text": "الإنذارات الحمراء تذهب إلى ممرض غرفة الانتظار، ونتائجه قد تدعم مقياس سلامة مستقبليًا."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "الخطر الذي أستعد له",
+        "body": "أدلة الفكرة هي الأقل حتى الآن، وفيها خطر حقيقي على العدالة: كبار السن وضعاف البصر وغير الناطقين بالإنجليزية وذوو الإعاقة قد يستخدمون الجهاز ببطء لأسباب لا علاقة لها بالمرض. قبل أي توسع سأتحقق منها بشكل منفصل بحسب العمر واللغة والإعاقة، مع إشعار وموافقة واضحين على جمع البيانات السلوكية."
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "اسألني عن هذه الفكرة",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

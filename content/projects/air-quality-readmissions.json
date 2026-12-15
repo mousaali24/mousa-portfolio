@@ -1,0 +1,163 @@
+{
+  "slug": "air-quality-readmissions",
+  "order": 1,
+  "featured": true,
+  "published": true,
+  "cover": "/images/air-quality-card.png",
+  "en": {
+    "title": "County air quality did not explain COPD or pneumonia readmission penalties",
+    "cardTitle": "Air quality and hospital readmission penalties",
+    "cardText": "3,035 US hospitals, CMS and EPA data, clustered regressions and bias weighting.",
+    "tags": "Python · statsmodels",
+    "coverAlt": "Chart of adjusted associations between air quality and readmissions",
+    "summary": "Medicare cuts payments to hospitals with too many readmissions. We tested whether hospitals in polluted counties are being penalized for their air rather than their care.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Data analyst, with Lexa Jones and Yunjie Zou"
+          },
+          {
+            "label": "Course",
+            "value": "SI 624, University of Michigan, 2026"
+          },
+          {
+            "label": "Data",
+            "value": "CMS, EPA, USDA, Census and HUD public files"
+          },
+          {
+            "label": "Tools",
+            "value": "Python, pandas, statsmodels, SciPy"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The question",
+            "body": "Polluted air worsens COPD and pneumonia, but CMS risk adjustment does not account for it. If air drives readmissions, hospitals in polluted counties could lose up to 3% of Medicare payments for their location."
+          },
+          {
+            "heading": "The data",
+            "body": "We linked EPA county air quality for 2022–2024 to every hospital in the FY2026 readmissions program we could place in a county: 2,198 hospitals in counties with reliable monitors, giving 3,641 hospital-condition rows."
+          },
+          {
+            "heading": "The method",
+            "body": "Regressions of each hospital's excess readmission ratio on four air measures, controlling for size, ownership and rurality, with errors clustered by county. We then reweighted for the small rural hospitals our data under-represents."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/air-quality-forest-plot.png",
+        "width": "normal",
+        "alt": "Forest plot: for COPD and pneumonia, the effect of each of four air measures on the excess readmission ratio, with 95% confidence intervals, all close to zero",
+        "caption": "After adjustment, no air measure raised readmission ratios. Source: CMS HRRP FY2026, EPA AQS 2022–2024, CMS Provider of Services, USDA RUCC 2023. n = 1,707 COPD and 1,933 pneumonia hospital rows."
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "What we found",
+            "body": "For pneumonia, no air measure was associated with readmissions. For COPD, the two severity measures were slightly negative: worse air went with marginally lower ratios, the opposite of what we expected.\n\nThe largest effect was 0.0026 per standard deviation, about 4% of one standard deviation of the ratio. That is far too small to move a hospital across the penalty threshold, and after reweighting and correcting for 16 tests, none held up."
+          },
+          {
+            "heading": "What it means",
+            "body": "For larger, urban hospitals, county air does not appear to bias COPD and pneumonia penalties. Quality teams get more from discharge planning, follow-up and medication reconciliation than from blaming local air.\n\nThe result says little about small rural hospitals, most of which have no air monitor, or about individual patients' exposure on specific smoke days."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Read the technical report",
+            "url": "/files/air-quality-readmissions-report.html",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "جودة الهواء في المقاطعة لا تفسّر غرامات إعادة إدخال مرضى الانسداد الرئوي والالتهاب الرئوي",
+    "cardTitle": "جودة الهواء وغرامات إعادة الإدخال في المستشفيات",
+    "cardText": "3,035 مستشفى أمريكيًا، وبيانات CMS وEPA، وانحدار مجمّع حسب المقاطعة مع ترجيح لتصحيح التحيّز.",
+    "tags": "Python · statsmodels",
+    "coverAlt": "مخطط العلاقة المعدلة بين جودة الهواء وإعادة الإدخال",
+    "summary": "يخفّض برنامج Medicare مدفوعات المستشفيات التي ترتفع فيها حالات إعادة الإدخال. اختبرنا ما إذا كانت المستشفيات في المقاطعات الملوّثة تُعاقَب بسبب هوائها لا بسبب جودة رعايتها.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "محلل بيانات، مع ليكسا جونز ويونجي زو"
+          },
+          {
+            "label": "المقرر",
+            "value": "SI 624، جامعة ميشيغان، 2026"
+          },
+          {
+            "label": "البيانات",
+            "value": "ملفات عامة من CMS وEPA ووزارة الزراعة ومكتب الإحصاء الأمريكي"
+          },
+          {
+            "label": "الأدوات",
+            "value": "Python، pandas، statsmodels، SciPy"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "السؤال",
+            "body": "يزيد تلوّث الهواء من حدّة الانسداد الرئوي المزمن والالتهاب الرئوي، لكن نموذج تعديل المخاطر لدى CMS لا يأخذه في الحسبان. فإن كان الهواء سببًا في إعادة الإدخال، فقد تخسر المستشفيات في المقاطعات الملوّثة حتى 3% من مدفوعاتها بسبب موقعها."
+          },
+          {
+            "heading": "البيانات",
+            "body": "ربطنا بيانات جودة الهواء للأعوام 2022–2024 بكل مستشفى في برنامج إعادة الإدخال لعام 2026 أمكن تحديد مقاطعته: 2,198 مستشفى في مقاطعات ذات أجهزة رصد موثوقة، أي 3,641 صفًّا لكل مستشفى وحالة."
+          },
+          {
+            "heading": "المنهجية",
+            "body": "نماذج انحدار لنسبة إعادة الإدخال الزائدة على أربعة مقاييس للهواء، مع ضبط حجم المستشفى وملكيته وطبيعة موقعه، وتجميع الأخطاء حسب المقاطعة. ثم أعدنا الترجيح لتمثيل المستشفيات الريفية الصغيرة الناقصة في بياناتنا."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/air-quality-forest-plot.png",
+        "width": "normal",
+        "alt": "مخطط يوضح أثر أربعة مقاييس لجودة الهواء على نسبة إعادة الإدخال الزائدة لمرضى الانسداد الرئوي والالتهاب الرئوي، وجميعها قريبة من الصفر",
+        "caption": "بعد الضبط، لم يرفع أيّ مقياس للهواء نسبة إعادة الإدخال. المصدر: CMS وEPA ووزارة الزراعة الأمريكية."
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "النتائج",
+            "body": "لم يرتبط أيّ مقياس للهواء بإعادة إدخال مرضى الالتهاب الرئوي. أما في الانسداد الرئوي المزمن، فجاء مقياسا شدّة التلوّث سالبين قليلًا: الهواء الأسوأ ارتبط بنسب أقل بفارق ضئيل، على عكس ما توقعناه.\n\nبلغ أكبر أثر 0.0026 لكل انحراف معياري، أي نحو 4% من انحراف معياري واحد للنسبة، وهو أصغر بكثير من أن ينقل مستشفى عبر عتبة الغرامة. وبعد إعادة الترجيح وتصحيح 16 اختبارًا، لم يصمد أيٌّ منها."
+          },
+          {
+            "heading": "ماذا يعني ذلك",
+            "body": "في المستشفيات الكبيرة والحضرية، لا يبدو أن هواء المقاطعة يُحيّز غرامات الانسداد الرئوي والالتهاب الرئوي. وتستفيد فرق الجودة أكثر من تخطيط الخروج والمتابعة ومطابقة الأدوية بدلًا من إلقاء اللوم على الهواء.\n\nولا تقول النتيجة الكثير عن المستشفيات الريفية الصغيرة التي يفتقر معظمها إلى أجهزة رصد، ولا عن تعرّض المرضى الأفراد في أيام الدخان."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "قراءة التقرير التقني (بالإنجليزية)",
+            "url": "/files/air-quality-readmissions-report.html",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

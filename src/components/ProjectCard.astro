@@ -1,0 +1,16 @@
+---
+import { pick, href } from '../lib/data.js';
+const { project, lang } = Astro.props;
+const c = pick(project, lang);
+const title = c.cardTitle || c.title;
+---
+<a class="card" href={href(lang, `/projects/${project.slug}/`)}>
+  <div class="card-media">
+    {project.cover && <img src={project.cover} alt={c.coverAlt || ''} loading="lazy" decoding="async" />}
+  </div>
+  <div class="card-body">
+    <h3>{title}</h3>
+    {c.cardText && <p>{c.cardText}</p>}
+    {c.tags && <span class="tags">{c.tags}</span>}
+  </div>
+</a>

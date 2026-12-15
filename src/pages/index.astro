@@ -1,0 +1,8 @@
+---
+import HomePage from '../components/HomePage.astro';
+---
+<HomePage lang="en" />
+<script is:inline>
+  // Send returning readers who chose Arabic to the Arabic home page.
+  try { if (localStorage.getItem('lang') === 'ar') location.replace('/ar/'); } catch (e) {}
+</script>

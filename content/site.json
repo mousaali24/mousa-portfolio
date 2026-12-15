@@ -1,0 +1,32 @@
+{
+  "name": {
+    "en": "Mousa Alhazmi",
+    "ar": "موسى الحازمي"
+  },
+  "tagline": {
+    "en": "Health informatics and data analyst",
+    "ar": "محلل بيانات ومعلوماتية صحية"
+  },
+  "description": {
+    "en": "Portfolio of Mousa Alhazmi, a health informatics and data analyst with a clinical background in respiratory care.",
+    "ar": "ملف أعمال موسى الحازمي، محلل بيانات ومعلوماتية صحية بخلفية سريرية في الرعاية التنفسية."
+  },
+  "photo": "/images/mousa-alhazmi.jpg",
+  "email": "mousaali@umich.edu",
+  "resume": "/files/Mousa-Alhazmi-Resume.pdf",
+  "calendly": "https://calendly.com/mousaali-umich/30min",
+  "linkedin": "https://www.linkedin.com/in/mousa-alhazmi/",
+  "github": "https://github.com/mousaali24",
+  "contactHeading": {
+    "en": "Let's talk",
+    "ar": "لنتحدث"
+  },
+  "contactText": {
+    "en": "Open to health data, informatics and digital health roles in the US and Saudi Arabia.",
+    "ar": "منفتح على فرص في بيانات الصحة والمعلوماتية الصحية والصحة الرقمية في الولايات المتحدة والمملكة العربية السعودية."
+  },
+  "projectsIntro": {
+    "en": "Data analysis, clinical product design and health innovation work.",
+    "ar": "أعمال في تحليل البيانات وتصميم المنتجات السريرية والابتكار الصحي."
+  }
+}

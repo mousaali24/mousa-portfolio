@@ -1,0 +1,247 @@
+{
+  "slug": "co2-wristband",
+  "order": 6,
+  "featured": false,
+  "published": true,
+  "cover": "/images/co2-concept.png",
+  "en": {
+    "title": "CO₂ Wristband: seeing respiratory flare-ups before they happen",
+    "cardTitle": "CO₂ Wristband",
+    "cardText": "A wearable that tracks CO₂ through the skin to warn of COPD flare-ups days earlier.",
+    "tags": "Venture · wearable health tech",
+    "coverAlt": "Capture, predict and act concept diagram",
+    "summary": "People with chronic lung disease often deteriorate at home with no warning. We are building a wristband that tracks CO₂ through the skin, so patients and their care team can act days earlier.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "Role",
+            "value": "Co-founder, clinical lead"
+          },
+          {
+            "label": "Co-founder",
+            "value": "Peter Selly, biomedical engineering"
+          },
+          {
+            "label": "Support",
+            "value": "Funded by the U-M Center for Entrepreneurship"
+          },
+          {
+            "label": "Stage",
+            "value": "Prototype in build, validation next"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "The problem",
+            "body": "Rising CO₂ is an early sign of a COPD flare-up, but measuring it takes an arterial blood draw or a bedside monitor. By the time symptoms are obvious, the result is an ER visit or a readmission.\n\nNo ambulatory device tracks CO₂ continuously outside the hospital. In Saudi Arabia alone, about 435,000 people were living with COPD in 2019 (Alqahtani, 2022)."
+          },
+          {
+            "heading": "What we heard",
+            "body": "Ten physician interviews at Michigan Medicine and King Faisal Specialist Hospital and Research Centre found no way to monitor CO₂ between visits, only pulse oximetry and symptom questionnaires."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/co2-concept.png",
+        "alt": "Concept diagram: the wristband captures CO2, heart rate, SpO2 and temperature, plus air quality and a symptom assessment from the phone; AI models predict a flare-up; the patient gets a green, yellow or red action",
+        "width": "normal"
+      },
+      {
+        "type": "highlight",
+        "heading": "How it works",
+        "items": [
+          {
+            "title": "Capture",
+            "text": "Transcutaneous CO₂ from a fluorescence-based skin film, plus oxygen saturation, heart rate, temperature, local air quality and the patient's symptom score."
+          },
+          {
+            "title": "Predict",
+            "text": "AI models combine these signals to forecast a flare-up. Published models reach about 92% accuracy seven days ahead without CO₂. Our goal is at least 90% sensitivity once CO₂ is added."
+          },
+          {
+            "title": "Act",
+            "text": "A plan the doctor sets turns the result into clear guidance: green, keep the usual plan; yellow, follow the care team's advice; red, contact the care team now."
+          }
+        ],
+        "intro": "The wristband watches the trend; the blood gas still confirms the diagnosis. It tells the doctor when to order one."
+      },
+      {
+        "type": "table",
+        "heading": "Validation roadmap",
+        "rows": [
+          {
+            "label": "Bench and chamber",
+            "text": "Prototype board and film tested in a controlled CO₂ chamber.",
+            "value": "Q1–Q2 2027"
+          },
+          {
+            "label": "On-skin testing",
+            "text": "10–15 healthy volunteers, compared with a bedside monitor and arterial blood gas.",
+            "value": "Q3 2027"
+          },
+          {
+            "label": "Clinical pilot",
+            "text": "Physician-led pilot with 50–100 COPD patients.",
+            "value": "2028"
+          }
+        ],
+        "note": "Goals: film response R² ≥ 0.98; mean bias under 5 mmHg against reference measurements."
+      },
+      {
+        "type": "image",
+        "image": "/images/co2-roadmap.png",
+        "alt": "Validation roadmap: prototype board on the bench, film fabrication and sealed chamber test, then on-skin testing against a bedside monitor and arterial blood gas",
+        "width": "wide"
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "Why it matters",
+            "body": "Earlier warning for patients, continuous data between visits for clinicians, and fewer avoidable ER visits and 30-day readmissions for health systems. In Saudi Arabia it maps to the Health Sector Transformation Program's remote monitoring and chronic respiratory disease prevention goals."
+          },
+          {
+            "heading": "What we are looking for",
+            "body": "Chemistry lab space for film fabrication, access to bedside CO₂ monitors and blood gas analysis for validation, a machine-learning mentor, and health-system collaborators in the US and Saudi Arabia."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Get in touch about the venture",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "title": "سوار ثاني أكسيد الكربون: رؤية نوبات الجهاز التنفسي قبل حدوثها",
+    "cardTitle": "سوار ثاني أكسيد الكربون",
+    "cardText": "جهاز يُلبس يقيس ثاني أكسيد الكربون عبر الجلد لينذر بنوبات الانسداد الرئوي قبلها بأيام.",
+    "tags": "مشروع ريادي · تقنيات صحية قابلة للارتداء",
+    "coverAlt": "مخطط فكرة السوار",
+    "summary": "يتدهور كثير من مرضى الرئة المزمنين في منازلهم دون إنذار. نبني سوارًا يقيس ثاني أكسيد الكربون عبر الجلد، ليتمكن المريض وفريقه الطبي من التدخل قبلها بأيام.",
+    "sections": [
+      {
+        "type": "meta",
+        "items": [
+          {
+            "label": "الدور",
+            "value": "شريك مؤسس، القائد السريري"
+          },
+          {
+            "label": "الشريك المؤسس",
+            "value": "بيتر سيلي، الهندسة الطبية الحيوية"
+          },
+          {
+            "label": "الدعم",
+            "value": "بتمويل من مركز ريادة الأعمال بجامعة ميشيغان"
+          },
+          {
+            "label": "المرحلة",
+            "value": "النموذج الأولي قيد البناء، والتحقق هو الخطوة التالية"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "المشكلة",
+            "body": "ارتفاع ثاني أكسيد الكربون علامة مبكرة لنوبة الانسداد الرئوي المزمن، لكن قياسه يتطلب سحب دم شرياني أو جهازًا بجانب السرير. وحين تتضح الأعراض تكون النتيجة زيارة للطوارئ أو إعادة دخول للمستشفى.\n\nلا يوجد جهاز متنقل يقيس ثاني أكسيد الكربون باستمرار خارج المستشفى. وفي المملكة العربية السعودية وحدها كان نحو 435 ألف شخص مصابين بالمرض عام 2019."
+          },
+          {
+            "heading": "ما سمعناه",
+            "body": "عشر مقابلات مع أطباء في Michigan Medicine ومستشفى الملك فيصل التخصصي ومركز الأبحاث أكدت عدم وجود طريقة لمراقبة ثاني أكسيد الكربون بين الزيارات، سوى مقياس التأكسج واستبيانات الأعراض."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": "/images/co2-concept.png",
+        "alt": "مخطط الفكرة: السوار يرصد ثاني أكسيد الكربون والنبض والأكسجين والحرارة مع جودة الهواء وتقييم الأعراض من الهاتف، ثم تتنبأ نماذج الذكاء الاصطناعي بالنوبة، ويحصل المريض على إرشاد أخضر أو أصفر أو أحمر",
+        "width": "normal"
+      },
+      {
+        "type": "highlight",
+        "heading": "كيف يعمل",
+        "items": [
+          {
+            "title": "الرصد",
+            "text": "ثاني أكسيد الكربون عبر الجلد من غشاء يعتمد على التألق، إضافة إلى تشبع الأكسجين ونبض القلب والحرارة وجودة الهواء المحلية ودرجة أعراض المريض."
+          },
+          {
+            "title": "التنبؤ",
+            "text": "نماذج ذكاء اصطناعي تجمع هذه الإشارات لتتوقع النوبة. النماذج المنشورة تصل إلى دقة نحو 92% قبل سبعة أيام دون ثاني أكسيد الكربون، وهدفنا الوصول إلى حساسية لا تقل عن 90% بعد إضافته."
+          },
+          {
+            "title": "التصرف",
+            "text": "خطة يضعها الطبيب تحوّل النتيجة إلى إرشاد واضح: أخضر استمر على خطتك، أصفر اتبع توصية فريقك، أحمر تواصل مع فريقك الآن."
+          }
+        ],
+        "intro": "السوار يراقب الاتجاه، وتحليل غازات الدم يبقى المؤكِّد للتشخيص. السوار يخبر الطبيب متى يطلبه."
+      },
+      {
+        "type": "table",
+        "heading": "خطة التحقق",
+        "rows": [
+          {
+            "label": "المختبر والحجرة",
+            "text": "اختبار اللوحة الإلكترونية والغشاء في حجرة ثاني أكسيد كربون مضبوطة.",
+            "value": "Q1–Q2 2027"
+          },
+          {
+            "label": "الاختبار على الجلد",
+            "text": "من 10 إلى 15 متطوعًا أصحاء، بالمقارنة مع جهاز السرير وتحليل غازات الدم الشرياني.",
+            "value": "Q3 2027"
+          },
+          {
+            "label": "تجربة سريرية",
+            "text": "تجربة بقيادة أطباء على 50 إلى 100 مريض بالانسداد الرئوي المزمن.",
+            "value": "2028"
+          }
+        ],
+        "note": "الأهداف: استجابة الغشاء R² ≥ 0.98، ومتوسط انحراف أقل من 5 ملم زئبق مقارنة بالقياسات المرجعية."
+      },
+      {
+        "type": "image",
+        "image": "/images/co2-roadmap.png",
+        "alt": "خطة التحقق: اللوحة الإلكترونية على طاولة المختبر، ثم تصنيع الغشاء واختباره في حجرة مغلقة، ثم الاختبار على الجلد مقارنة بجهاز السرير وتحليل غازات الدم",
+        "width": "wide"
+      },
+      {
+        "type": "columns",
+        "items": [
+          {
+            "heading": "لماذا يهم",
+            "body": "إنذار أبكر للمرضى، وبيانات مستمرة للأطباء بين الزيارات، وزيارات طوارئ وإعادات دخول أقل للأنظمة الصحية. وفي المملكة يتوافق مع أهداف برنامج تحول القطاع الصحي في المراقبة المنزلية عن بُعد والوقاية من أمراض الجهاز التنفسي المزمنة."
+          },
+          {
+            "heading": "ما نبحث عنه",
+            "body": "مساحة في مختبر كيمياء لتصنيع الغشاء، وإمكانية استخدام أجهزة قياس ثاني أكسيد الكربون وتحليل غازات الدم للتحقق، ومرشد في تعلم الآلة، وشركاء من الأنظمة الصحية في الولايات المتحدة والسعودية."
+          }
+        ]
+      },
+      {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "تواصل معي بشأن المشروع",
+            "url": "mailto:mousaali@umich.edu",
+            "style": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}

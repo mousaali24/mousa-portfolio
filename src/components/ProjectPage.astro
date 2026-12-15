@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocks from './Blocks.astro';
+import { pick, href, UI } from '../lib/data.js';
+const { project, lang } = Astro.props;
+const c = pick(project, lang);
+const t = UI[lang];
+---
+<Base lang={lang} title={c.title} description={c.summary} altPath={`/projects/${project.slug}/`} image={project.cover}>
+  <article>
+    <header class="wrap case-head">
+      <h1>{c.title}</h1>
+      {c.summary && <p class="lede">{c.summary}</p>}
+    </header>
+    <div class="wrap case-body">
+      <Blocks blocks={c.sections || []} lang={lang} />
+      <div class="case-foot btns">
+        <a class="btn btn-secondary" href={href(lang, '/projects/')}>{t.back}</a>
+      </div>
+    </div>
+  </article>
+</Base>
