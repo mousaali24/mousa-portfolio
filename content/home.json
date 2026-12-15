@@ -29,7 +29,8 @@
             "title": "Research Assistant, Data Analyst",
             "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
             "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck.",
-            "link": "https://cheps.engin.umich.edu/current-projects/"
+            "link": "https://cheps.engin.umich.edu/current-projects/",
+            "image": "/images/center-for-healthcare-engineering-patient-safety.webp"
           },
           {
             "date": "Jan 2026 – Now",
