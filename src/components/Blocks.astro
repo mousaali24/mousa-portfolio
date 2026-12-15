@@ -4,7 +4,7 @@
 import { rich, plain } from '../lib/text.js';
 import { getProjects, pick, href, UI } from '../lib/data.js';
 import ProjectCard from './ProjectCard.astro';
-import CodeStatement from './CodeStatement.astro';
+import Lungs from './Lungs.astro';
 
 const { blocks = [], lang = 'en', wrap = false } = Astro.props;
 const t = UI[lang];
@@ -25,17 +25,11 @@ const projects = getProjects();
       {(b.items || []).map((i) => <div><dt>{i.label}</dt><dd set:html={plain(i.value)} /></div>)}
     </dl>
   );
-  if (b.type === 'statement' && b.code) return (
-    <section class="statement-wrap is-code" id={id} data-statement>
-      <div class="statement-pin">
-        <CodeStatement code={b.code} filename={b.filename || 'mousa.ts'} lungs={b.showLungs !== false} lang={lang} />
-      </div>
-    </section>
-  );
   if (b.type === 'statement' && b.text) return (
-    <section class="statement-wrap" id={id} data-statement>
+    <section class={`statement-wrap ${b.showLungs !== false ? 'has-lungs' : ''}`} id={id} data-statement>
       <div class="statement-pin">
         <p class="statement">{b.text.trim().split(/\s+/).map((w, n, all) => <><span class="w">{w}</span>{n < all.length - 1 ? ' ' : ''}</>)}</p>
+        {b.showLungs !== false && <Lungs />}
       </div>
     </section>
   );

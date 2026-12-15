@@ -1,0 +1,38 @@
+---
+// Line drawing of lungs. Airways are drawn as you scroll; small data points flow along them
+// (inward when scrolling down, outward when scrolling up). Decorative only.
+const mirror = (d) => d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g, (_, x, y) => `${400 - Number(x)},${y}`);
+const lobeL = 'M182,138 C176,112 150,100 122,112 C88,128 66,190 60,262 C55,322 62,372 96,388 C126,402 166,388 178,356 C184,334 184,300 182,268 Z';
+const T = 'M200,32 L200,150';
+const BL = 'C192,166 176,178 160,186';
+const segs = {
+  upper: 'C146,204 136,220 128,236',
+  lowerA: 'C120,254 112,272 104,292',
+  tipA: 'C100,306 96,318 92,332',
+  midB: 'C134,258 138,280 140,300 C138,318 134,334 128,350',
+  inner: 'C162,212 163,236 162,260 C161,284 160,306 158,330',
+};
+// Visible airways (left), then mirrored.
+const airL = [
+  T, `M200,150 ${BL}`, `M160,186 ${segs.upper} ${segs.lowerA}`, `M128,236 ${segs.midB}`, `M160,186 ${segs.inner}`, `M104,292 ${segs.tipA}`,
+];
+// Full routes from the top of the windpipe to each tip, for the flowing points.
+const routesL = [
+  `${T} ${BL} ${segs.upper} ${segs.lowerA}`,
+  `${T} ${BL} ${segs.upper} ${segs.lowerA} ${segs.tipA}`,
+  `${T} ${BL} ${segs.upper} ${segs.midB}`,
+  `${T} ${BL} ${segs.inner}`,
+];
+const air = [...airL.map((d, i) => ({ d, k: i * 0.5 })), ...airL.slice(1).map((d, i) => ({ d: mirror(d), k: (i + 1) * 0.5 }))];
+const routes = [...routesL, ...routesL.map(mirror)];
+const tipsL = [[104, 292], [92, 332], [128, 350], [158, 330], [140, 300], [162, 260]];
+const tips = [...tipsL, ...tipsL.map(([x, y]) => [400 - x, y])];
+---
+<svg class="lungs" viewBox="0 0 400 440" aria-hidden="true" focusable="false" data-lungs>
+  <path class="lobe" d={lobeL} pathLength="1" />
+  <path class="lobe" d={mirror(lobeL)} pathLength="1" />
+  {air.map((p) => <path class="airway" d={p.d} pathLength="1" style={`--k:${p.k}`} />)}
+  {routes.map((d) => <path class="route" d={d} />)}
+  {tips.map(([x, y], i) => <circle class="node" cx={x} cy={y} r="4.5" style={`--i:${i % 6}`} />)}
+  <g class="flow"></g>
+</svg>

@@ -10,8 +10,9 @@ Rules set by Mousa (keep these on every page):
 - One solid button (black, green on hover) and one outlined button.
 - Never show patient or confidential data.
 
-Motion (inspired by opalapp.com, kept to two moments):
-- One dark statement section after the hero, shown as a code editor (IBM Plex Mono, the only place monospace is used) with a line drawing of lungs on the right whose airways end in green data points. Code lights up token by token and the lungs draw themselves as you scroll. Lungs stay on the right in Arabic too. Edit the code in Pages CMS (Statement section). The contact band is the only other dark section, in the same near-black.
+Motion (inspired by opalapp.com):
+- One dark statement section after the hero: a large serif sentence on the left that lights up word by word, and a line drawing of lungs on the right (in Arabic too). The lungs draw as you scroll, and green data points flow along the airways: inward when scrolling down, outward when scrolling up. No code editor or monospace (Mousa found it didn't look right).
+- Hero photo: as you start scrolling it glides to the middle of the screen and grows slightly, the hero text fades, then the photo fades and slides under the dark section. Desktop only; off for reduced motion. The contact band is the only other dark section, in the same near-black.
 - Project cards rise in once, lightly staggered. No other scroll animations, counters, marquees or carousels.
 - The header is a floating rounded bar.
 
