@@ -90,12 +90,14 @@ const projects = getProjects();
       <div class={`list-items ${b.layout === 'cards' ? 'as-cards' : 'as-timeline'}`}>
         {(b.items || []).map((i) => (
           <div>
-            {i.date && <span class="l-date"><bdi>{i.date}</bdi></span>}
+            <div class="l-side">
+              {i.date && <span class="l-date"><bdi>{i.date}</bdi></span>}
+              {i.image && <img class="l-logo" src={i.image} alt={i.alt || ''} loading="lazy" decoding="async" />}
+            </div>
             <div>
               {i.link ? <h3><a href={/^\/(?!files|images)/.test(i.link) ? href(lang, i.link) : i.link} target={/^https?:/.test(i.link) ? '_blank' : undefined} rel="noopener">{i.title}</a></h3> : <h3>{i.title}</h3>}
               {i.subtitle && <p class="l-sub">{i.subtitle}</p>}
               {i.text && <div class="rich" set:html={rich(i.text)} />}
-              {i.image && <img src={i.image} alt={i.alt || ''} loading="lazy" decoding="async" />}
             </div>
           </div>
         ))}
