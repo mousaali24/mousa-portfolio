@@ -1,6 +1,6 @@
 # Design rules for this site
 
-Direction: design D, editorial. Paper ground, IBM Plex Serif for English display headings, IBM Plex Sans for text, IBM Plex Sans Arabic for all Arabic. Green #0E6B47 for links and the contact band; orange #D9822B only inside charts.
+Direction: design D, editorial. Paper ground, IBM Plex Serif for English display headings, IBM Plex Sans for text, IBM Plex Sans Arabic for all Arabic. Green #0E6B47 for links and hover states; the statement and contact sections are near-black (#16181A) so the dark sections match; orange #D9822B only inside charts.
 
 Rules set by Mousa (keep these on every page):
 - Round profile photo, plain, with no ring or frame.
@@ -11,6 +11,6 @@ Rules set by Mousa (keep these on every page):
 - Never show patient or confidential data.
 
 Motion (inspired by opalapp.com, kept to two moments):
-- One dark statement section after the hero; its words light up as you scroll. Edit the text in Pages CMS (Statement section). No other dark sections.
+- One dark statement section after the hero; its words light up as you scroll. Edit the text in Pages CMS (Statement section). The contact band is the only other dark section, in the same near-black.
 - Project cards rise in once, lightly staggered. No other scroll animations, counters, marquees or carousels.
 - The header is a floating rounded bar.

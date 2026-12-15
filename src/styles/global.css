@@ -61,8 +61,8 @@ html[lang='en'] .brand { font-family: var(--font-display); font-size: 19px; }
 .btn-secondary { border-color: #C9C5BC; }
 .btn-secondary:hover { border-color: var(--ink); color: var(--ink); }
 .on-dark .btn { border-color: rgba(255,255,255,0.45); color: #fff; }
-.on-dark .btn-primary { background: #fff; border-color: #fff; color: var(--accent-dark); }
-.on-dark .btn-primary:hover { background: #E8F2EC; color: var(--accent-dark); }
+.on-dark .btn-primary { background: #F4F2EC; border-color: #F4F2EC; color: var(--ink); }
+.on-dark .btn-primary:hover { background: #fff; border-color: #fff; color: var(--accent); }
 .on-dark .btn-secondary:hover { border-color: #fff; color: #fff; }
 
 /* Hero: fills the first screen */
@@ -205,11 +205,11 @@ html[lang='ar'] .quote { font-family: var(--font-ar); }
 .case-foot { padding-top: 32px; border-top: 1px solid var(--line); }
 
 /* Contact */
-.contact { background: var(--accent-dark); color: #fff; }
+.contact { background: var(--ink); color: #F4F2EC; }
 .contact .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; padding-block: clamp(72px, 9vw, 120px); }
 .contact h2 { font-size: clamp(40px, 5vw, 64px); letter-spacing: -0.02em; }
 html[lang='ar'] .contact h2 { letter-spacing: 0; }
-.contact p { color: #CFE3D7; margin-top: 12px; max-width: 46ch; }
+.contact p { color: #B4B6B3; margin-top: 12px; max-width: 46ch; }
 
 .site-footer { padding-block: 28px; font-size: 14px; color: var(--muted); }
 
