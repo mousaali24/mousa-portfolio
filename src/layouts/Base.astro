@@ -10,6 +10,7 @@ import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/600.css';
 import '../styles/global.css';
 import { getSite, getHome, href, UI } from '../lib/data.js';
+import Icon from '../components/Icon.astro';
 
 const { lang = 'en', title, description, altPath = '/', image } = Astro.props;
 const site = getSite();
@@ -66,10 +67,10 @@ const arPath = href('ar', altPath);
           {site.contactText?.[lang] && <p>{site.contactText[lang]}</p>}
         </div>
         <div class="btns">
-          <a class="btn btn-primary" href={`mailto:${site.email}`}>{t.email}</a>
-          {site.resume && <a class="btn btn-secondary" href={site.resume} download>{t.resume}</a>}
-          {site.calendly && <a class="btn btn-secondary" href={site.calendly} target="_blank" rel="noopener">{t.book}</a>}
-          {site.linkedin && <a class="btn btn-secondary" href={site.linkedin} target="_blank" rel="noopener">{t.linkedin}</a>}
+          <a class="btn btn-primary" href={`mailto:${site.email}`}><Icon name="mail" />{t.email}</a>
+          {site.resume && <a class="btn btn-secondary" href={site.resume} download><Icon name="resume" />{t.resume}</a>}
+          {site.calendly && <a class="btn btn-secondary" href={site.calendly} target="_blank" rel="noopener"><Icon name="video" />{t.book}</a>}
+          {site.linkedin && <a class="btn btn-secondary" href={site.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" />{t.linkedin}</a>}
         </div>
       </div>
     </section>
