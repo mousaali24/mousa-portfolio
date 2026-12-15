@@ -4,6 +4,7 @@
     "bio": "Former respiratory therapist and VP of Respiratory Care in Saudi Arabia's Ministry of Defense hospitals. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working in Python, SQL and Tableau.",
     "status": "Open to health data and informatics roles in the US and Saudi Arabia.",
     "highlights": [
+      "MHI/MSI",
       "RRT-NPS",
       "PMP",
       "PMI-CPMAI"
@@ -82,13 +83,15 @@
             "date": "2024",
             "title": "Respiratory Care Symposium 2024",
             "subtitle": "Armed Forces Hospital, Saudi Arabia",
-            "text": "Led a symposium for 80+ attendees across five professions, which produced three new quality improvement projects."
+            "text": "Led a symposium for 80+ attendees across five professions, which produced three new quality improvement projects.",
+            "image": "/images/images.jpeg"
           },
           {
             "date": "2021 – 2025",
             "title": "Project management trainer",
             "subtitle": "Ministry of Defense health services, Saudi Arabia",
-            "text": "Designed and delivered PMBOK-aligned training to 40+ healthcare leaders, improving trainee project success rates by 25%."
+            "text": "Designed and delivered PMBOK-aligned training to 40+ healthcare leaders, improving trainee project success rates by 25%.",
+            "image": "/images/images.jpeg"
           }
         ],
         "type": "list"
