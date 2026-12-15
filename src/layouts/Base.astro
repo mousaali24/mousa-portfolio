@@ -49,6 +49,7 @@ const arPath = href('ar', altPath);
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href={href(lang, '/')}><span class="brand-name">{name}</span>{creds.length > 0 && <span class="brand-creds"><span class="brand-sep">{lang === 'ar' ? '، ' : ', '}</span><bdi dir="ltr">{creds.join(', ')}</bdi></span>}</a>
+        {site.photo && <span class="header-avatar" aria-hidden="true"><img src={site.photo} alt="" width="38" height="38" /></span>}
         <nav class="nav" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Main'}>
           <a href={href(lang, '/projects/')}>{t.projects}</a>
           <a href={href(lang, '/') + '#experience'}>{t.experience}</a>
@@ -149,40 +150,45 @@ const arPath = href('ar', altPath);
         draw();
       })();
 
-      // Hero photo: glides to the middle as you start scrolling, then fades away under the dark section.
+      // Hero photo: as the page moves up, the photo shrinks and flies into the menu bar (between the
+      // credentials and the links) and stays there; scrolling back to the top returns it to the hero.
       (function () {
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        var hero = document.querySelector('.hero');
-        var photo = hero && hero.querySelector('.hero-photo');
-        var text = hero && hero.querySelector('.hero-text');
-        if (!photo) return;
-        var wide = window.matchMedia('(min-width: 901px)');
+        var photo = document.querySelector('.hero-photo');
+        var slot = document.querySelector('.header-avatar');
+        if (!photo || !slot) return;
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var base = null;
         function measure() {
-          photo.style.transform = ''; 
+          var t = photo.style.transform; photo.style.transform = 'none';
           var r = photo.getBoundingClientRect();
-          base = { cx: r.left + r.width / 2, top: r.top + window.scrollY };
+          base = { cx: r.left + r.width / 2, cy: r.top + window.scrollY + r.height / 2, w: r.width, top: r.top + window.scrollY };
+          photo.style.transform = t;
         }
         var ticking = false;
         function update() {
           ticking = false;
-          if (!wide.matches) { photo.style.transform = ''; photo.style.opacity = ''; if (text) { text.style.opacity = ''; text.style.transform = ''; } return; }
-          var h = hero.offsetHeight;
-          var q = Math.min(1, Math.max(0, window.scrollY / (h * 0.85)));
-          var e = q < 0.5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;
-          var m = Math.min(1, q / 0.45); var em = 1 - Math.pow(1 - m, 3);
-          var dx = (window.innerWidth / 2 - base.cx) * em;
-          var dy = window.scrollY * 0.9;
-          var s = 1 + 0.2 * em - 0.3 * Math.max(0, (q - 0.6) / 0.4);
-          photo.style.transform = 'translate3d(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px,0) scale(' + s.toFixed(3) + ')';
-          photo.style.opacity = (1 - Math.max(0, (q - 0.55) / 0.45)).toFixed(3);
-          if (text) { text.style.opacity = (1 - Math.min(1, q * 1.8)).toFixed(3); text.style.transform = 'translateY(' + (-q * 40).toFixed(1) + 'px)'; }
+          var y = window.scrollY;
+          var sr = slot.getBoundingClientRect();
+          var tx = sr.left + sr.width / 2, ty = sr.top + sr.height / 2;
+          var end = Math.max(1, base.cy - ty);
+          var q = Math.min(1, Math.max(0, y / end));
+          if (still) q = q < 1 ? 0 : 1;
+          var e = q < 0.5 ? 4 * q * q * q : 1 - Math.pow(-2 * q + 2, 3) / 2;
+          var cx = base.cx + (tx - base.cx) * e;
+          var cy = (base.cy - y) + (ty - (base.cy - y)) * e;
+          var sc = 1 + (sr.width / base.w - 1) * e;
+          var dx = cx - base.cx, dy = cy - (base.cy - y);
+          photo.style.transform = 'translate3d(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px,0) scale(' + sc.toFixed(4) + ')';
+          var docked = q >= 1;
+          photo.style.visibility = docked ? 'hidden' : '';
+          slot.classList.toggle('on', docked);
         }
         function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-        window.addEventListener('load', function () { measure(); update(); });
-        window.addEventListener('resize', function () { measure(); update(); });
+        function reset() { measure(); update(); }
+        window.addEventListener('load', reset);
+        window.addEventListener('resize', reset);
         window.addEventListener('scroll', onScroll, { passive: true });
-        measure(); update();
+        reset();
       })();
 
       // Project cards rise in once, lightly staggered, the first time they come into view.
