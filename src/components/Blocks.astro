@@ -112,9 +112,11 @@ const projects = getProjects();
     const shown = list.slice(0, b.count || list.length);
     return (
       <section class="block" id={id || 'projects'}>
-        {b.heading && <h2 class="section-title">{b.heading}</h2>}
+        <div class="section-head">
+          {b.heading && <h2 class="section-title">{b.heading}</h2>}
+          {b.showAllLink !== false && <a class="see-all" href={href(lang, '/projects/')}>{t.seeAll}</a>}
+        </div>
         <div class="cards">{shown.map((p) => <ProjectCard project={p} lang={lang} />)}</div>
-        {b.showAllLink !== false && <a class="see-all" href={href(lang, '/projects/')}>{t.seeAll}</a>}
       </section>
     );
   }

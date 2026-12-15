@@ -114,6 +114,15 @@
         ],
         "type": "list"
       }
+<<<<<<< Updated upstream
+=======
+    ],
+    "status": "Open to health data and informatics roles in the US and Saudi Arabia.",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI"
+>>>>>>> Stashed changes
     ]
   },
   "ar": {
@@ -225,6 +234,15 @@
         ],
         "type": "list"
       }
+<<<<<<< Updated upstream
+=======
+    ],
+    "status": "متاح لفرص البيانات والمعلوماتية الصحية في الولايات المتحدة والسعودية.",
+    "highlights": [
+      "RRT-NPS",
+      "PMP",
+      "PMI-CPMAI"
+>>>>>>> Stashed changes
     ]
   }
 }

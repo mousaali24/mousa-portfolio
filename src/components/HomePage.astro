@@ -13,7 +13,6 @@ const sections = h.sections || [];
   <div class="hero-band"><div class="wrap">
     <section class="hero">
       <div class="hero-text">
-        {h.status && <p class="status"><span class="status-dot" aria-hidden="true"></span>{h.status}</p>}
         <p class="hero-name">{site.name?.[lang]}</p>
         <h1>{h.headline}</h1>
         {h.bio && <p class="hero-bio">{h.bio}</p>}
@@ -21,13 +20,18 @@ const sections = h.sections || [];
           <a class="btn btn-primary" href={`mailto:${site.email}`}>{t.email}</a>
           {site.resume && <a class="btn btn-secondary" href={site.resume} download>{t.resume}</a>}
         </div>
-        {h.highlights?.length > 0 && <ul class="chips" aria-label={lang === 'ar' ? 'الشهادات والمهارات' : 'Credentials and skills'}>{h.highlights.filter(Boolean).map((c) => <li><bdi>{c}</bdi></li>)}</ul>}
+        {(h.highlights?.length > 0 || h.status) && (
+          <div class="hero-foot">
+            {h.highlights?.length > 0 && <p class="creds">{h.highlights.filter(Boolean).map((c, n) => <>{n > 0 && <span class="sep" aria-hidden="true"> · </span>}<bdi>{c}</bdi></>)}</p>}
+            {h.status && <p class="status">{h.status}</p>}
+          </div>
+        )}
       </div>
-      {(h.photo || site.photo) && <div class="hero-photo"><span class="photo-ring" aria-hidden="true"></span><img src={h.photo || site.photo} alt={h.photoAlt || ''} width="340" height="340" /></div>}
+      {(h.photo || site.photo) && <div class="hero-photo"><img src={h.photo || site.photo} alt={h.photoAlt || ''} width="340" height="340" /></div>}
     </section>
   </div></div>
   {sections.map((s, i) => (
-    <div class={i % 2 === 0 ? 'band' : ''}>
+    <div class="sec">
       <div class="wrap section">
         <Blocks blocks={[s]} lang={lang} />
       </div>
