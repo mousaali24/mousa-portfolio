@@ -1,8 +1,8 @@
 {
   "slug": "co2-wristband",
-  "order": 6,
-  "featured": false,
+  "order": 1,
   "published": true,
+  "featured": false,
   "cover": "/images/co2-concept.png",
   "en": {
     "title": "CO₂ Wristband: seeing respiratory flare-ups before they happen",
@@ -13,7 +13,6 @@
     "summary": "People with chronic lung disease often deteriorate at home with no warning. We are building a wristband that tracks CO₂ through the skin, so patients and their care team can act days earlier.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "Role",
@@ -31,10 +30,10 @@
             "label": "Stage",
             "value": "Prototype in build, validation next"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "The problem",
@@ -44,17 +43,18 @@
             "heading": "What we heard",
             "body": "Ten physician interviews at Michigan Medicine and King Faisal Specialist Hospital and Research Centre found no way to monitor CO₂ between visits, only pulse oximetry and symptom questionnaires."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "image",
         "image": "/images/co2-concept.png",
         "alt": "Concept diagram: the wristband captures CO2, heart rate, SpO2 and temperature, plus air quality and a symptom assessment from the phone; AI models predict a flare-up; the patient gets a green, yellow or red action",
-        "width": "normal"
+        "width": "normal",
+        "type": "image"
       },
       {
-        "type": "highlight",
         "heading": "How it works",
+        "intro": "The wristband watches the trend; the blood gas still confirms the diagnosis. It tells the doctor when to order one.",
         "items": [
           {
             "title": "Capture",
@@ -69,10 +69,9 @@
             "text": "A plan the doctor sets turns the result into clear guidance: green, keep the usual plan; yellow, follow the care team's advice; red, contact the care team now."
           }
         ],
-        "intro": "The wristband watches the trend; the blood gas still confirms the diagnosis. It tells the doctor when to order one."
+        "type": "highlight"
       },
       {
-        "type": "table",
         "heading": "Validation roadmap",
         "rows": [
           {
@@ -91,16 +90,16 @@
             "value": "2028"
           }
         ],
-        "note": "Goals: film response R² ≥ 0.98; mean bias under 5 mmHg against reference measurements."
+        "note": "Goals: film response R² ≥ 0.98; mean bias under 5 mmHg against reference measurements.",
+        "type": "table"
       },
       {
-        "type": "image",
         "image": "/images/co2-roadmap.png",
         "alt": "Validation roadmap: prototype board on the bench, film fabrication and sealed chamber test, then on-skin testing against a bedside monitor and arterial blood gas",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "Why it matters",
@@ -110,17 +109,18 @@
             "heading": "What we are looking for",
             "body": "Chemistry lab space for film fabrication, access to bedside CO₂ monitors and blood gas analysis for validation, a machine-learning mentor, and health-system collaborators in the US and Saudi Arabia."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "Get in touch about the venture",
             "url": "mailto:mousaali@umich.edu",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   },
@@ -133,7 +133,6 @@
     "summary": "يتدهور كثير من مرضى الرئة المزمنين في منازلهم دون إنذار. نبني سوارًا يقيس ثاني أكسيد الكربون عبر الجلد، ليتمكن المريض وفريقه الطبي من التدخل قبلها بأيام.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "الدور",
@@ -151,10 +150,10 @@
             "label": "المرحلة",
             "value": "النموذج الأولي قيد البناء، والتحقق هو الخطوة التالية"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "المشكلة",
@@ -164,17 +163,18 @@
             "heading": "ما سمعناه",
             "body": "عشر مقابلات مع أطباء في Michigan Medicine ومستشفى الملك فيصل التخصصي ومركز الأبحاث أكدت عدم وجود طريقة لمراقبة ثاني أكسيد الكربون بين الزيارات، سوى مقياس التأكسج واستبيانات الأعراض."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "image",
         "image": "/images/co2-concept.png",
         "alt": "مخطط الفكرة: السوار يرصد ثاني أكسيد الكربون والنبض والأكسجين والحرارة مع جودة الهواء وتقييم الأعراض من الهاتف، ثم تتنبأ نماذج الذكاء الاصطناعي بالنوبة، ويحصل المريض على إرشاد أخضر أو أصفر أو أحمر",
-        "width": "normal"
+        "width": "normal",
+        "type": "image"
       },
       {
-        "type": "highlight",
         "heading": "كيف يعمل",
+        "intro": "السوار يراقب الاتجاه، وتحليل غازات الدم يبقى المؤكِّد للتشخيص. السوار يخبر الطبيب متى يطلبه.",
         "items": [
           {
             "title": "الرصد",
@@ -189,10 +189,9 @@
             "text": "خطة يضعها الطبيب تحوّل النتيجة إلى إرشاد واضح: أخضر استمر على خطتك، أصفر اتبع توصية فريقك، أحمر تواصل مع فريقك الآن."
           }
         ],
-        "intro": "السوار يراقب الاتجاه، وتحليل غازات الدم يبقى المؤكِّد للتشخيص. السوار يخبر الطبيب متى يطلبه."
+        "type": "highlight"
       },
       {
-        "type": "table",
         "heading": "خطة التحقق",
         "rows": [
           {
@@ -211,16 +210,16 @@
             "value": "2028"
           }
         ],
-        "note": "الأهداف: استجابة الغشاء R² ≥ 0.98، ومتوسط انحراف أقل من 5 ملم زئبق مقارنة بالقياسات المرجعية."
+        "note": "الأهداف: استجابة الغشاء R² ≥ 0.98، ومتوسط انحراف أقل من 5 ملم زئبق مقارنة بالقياسات المرجعية.",
+        "type": "table"
       },
       {
-        "type": "image",
         "image": "/images/co2-roadmap.png",
         "alt": "خطة التحقق: اللوحة الإلكترونية على طاولة المختبر، ثم تصنيع الغشاء واختباره في حجرة مغلقة، ثم الاختبار على الجلد مقارنة بجهاز السرير وتحليل غازات الدم",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "لماذا يهم",
@@ -230,17 +229,18 @@
             "heading": "ما نبحث عنه",
             "body": "مساحة في مختبر كيمياء لتصنيع الغشاء، وإمكانية استخدام أجهزة قياس ثاني أكسيد الكربون وتحليل غازات الدم للتحقق، ومرشد في تعلم الآلة، وشركاء من الأنظمة الصحية في الولايات المتحدة والسعودية."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "تواصل معي بشأن المشروع",
             "url": "mailto:mousaali@umich.edu",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   }
