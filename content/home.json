@@ -50,6 +50,18 @@
             "subtitle": "Armed Forces Hospital, Ministry of Defense, Saudi Arabia",
             "text": "- As VP of Respiratory Care, led CBAHI-aligned quality projects that improved accreditation scores 15% and cut documentation time 30%.\n- Cerner EHR super-user, training staff across adult critical care and PICU.",
             "image": "/images/screenshot-2026-12-16-at-00-14-38.png"
+          },
+          {
+            "date": "Apr 2020 – Nov 2021",
+            "title": "Respiratory Specialist",
+            "subtitle": "King Fahad Central Hospital, Ministry of Health, Jazan",
+            "text": "- Provided respiratory care in isolation units and emergency rooms during COVID-19, improving patient outcomes.\n- Led frontline crisis management with rapid response respiratory teams."
+          },
+          {
+            "date": "Oct 2019 – Mar 2020",
+            "title": "Respiratory Specialist",
+            "subtitle": "Al-Hayat National Hospital, Alinma Medical Services, Jazan",
+            "text": "- Led a team of 14 staff supporting 20 ICU beds, improving operations by 80%.\n- Played a key role in securing a Ministry of Health ICU operations contract."
           }
         ],
         "type": "list"
@@ -177,6 +189,18 @@
             "subtitle": "مستشفى القوات المسلحة، وزارة الدفاع، المملكة العربية السعودية",
             "text": "- بصفتي نائب رئيس قسم الرعاية التنفسية، قدت مشاريع جودة متوافقة مع معايير سباهي رفعت درجات الاعتماد 15% وخفّضت وقت التوثيق 30%.\n- مستخدم خبير لنظام Cerner، ودرّبت الكوادر في العناية المركزة للكبار والأطفال.",
             "image": "/images/screenshot-2026-12-16-at-00-14-38.png"
+          },
+          {
+            "date": "أبريل 2020 – نوفمبر 2021",
+            "title": "أخصائي علاج تنفسي",
+            "subtitle": "مستشفى الملك فهد المركزي بجازان، وزارة الصحة",
+            "text": "- قدمت الرعاية التنفسية في وحدات العزل والطوارئ خلال جائحة كوفيد-19، وأسهمت في تحسين نتائج المرضى.\n- قدت جهود إدارة الأزمات في الخطوط الأمامية ضمن فرق الاستجابة التنفسية السريعة."
+          },
+          {
+            "date": "أكتوبر 2019 – مارس 2020",
+            "title": "أخصائي علاج تنفسي",
+            "subtitle": "مستشفى الحياة الوطني بجازان، الإنماء للخدمات الطبية",
+            "text": "- قدت فريقًا من 14 موظفًا لدعم 20 سريرًا في العناية المركزة، وحسّنت كفاءة العمليات بنسبة 80%.\n- أديت دورًا رئيسيًا في الحصول على عقد تشغيل العناية المركزة مع وزارة الصحة."
           }
         ],
         "type": "list"
