@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Blocks from './Blocks.astro';
 import { getHome, getSite, UI } from '../lib/data.js';
 import Icon from './Icon.astro';
+import { plain } from '../lib/text.js';
 const { lang } = Astro.props;
 const h = getHome(lang);
 const site = getSite();
@@ -16,7 +17,7 @@ const sections = h.sections || [];
       <div class="hero-text">
         <p class="hero-name">{site.name?.[lang]}</p>
         <h1>{h.headline}</h1>
-        {h.bio && <p class="hero-bio">{h.bio}</p>}
+        {h.bio && <p class="hero-bio" set:html={plain(h.bio)} />}
         <div class="btns">
           <a class="btn btn-primary" href={`mailto:${site.email}`}><Icon name="mail" />{t.email}</a>
           {site.resume && <a class="btn btn-secondary" href={site.resume} download><Icon name="resume" />{t.resume}</a>}
