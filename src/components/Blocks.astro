@@ -96,7 +96,7 @@ const projects = getProjects();
             </div>
             <div>
               {i.link ? <h3><a href={/^\/(?!files|images)/.test(i.link) ? href(lang, i.link) : i.link} target={/^https?:/.test(i.link) ? '_blank' : undefined} rel="noopener">{i.title}</a></h3> : <h3>{i.title}</h3>}
-              {i.subtitle && <p class="l-sub">{i.subtitle}</p>}
+              {i.subtitle && <p class="l-sub">{i.subtitleLink ? <a href={i.subtitleLink} target="_blank" rel="noopener">{i.subtitle}</a> : i.subtitle}</p>}
               {i.text && <div class="rich" set:html={rich(i.text)} />}
             </div>
           </div>

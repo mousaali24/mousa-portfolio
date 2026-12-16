@@ -202,8 +202,9 @@ content:
                       - { name: date, label: Date, type: string }
                       - { name: title, label: Title, type: string }
                       - { name: subtitle, label: Organization or subtitle, type: string }
+                      - { name: subtitleLink, label: Organization website (optional; makes the organization name a link), type: string }
                       - { name: text, label: Description, type: text }
-                      - { name: link, label: Link (optional), type: string }
+                      - { name: link, label: Title link (optional; e.g. the project page), type: string }
                       - { name: image, label: Image (optional), type: image }
                       - { name: alt, label: Image description, type: string }
               - name: meta

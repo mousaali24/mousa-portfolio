@@ -226,6 +226,8 @@ html[lang='ar'] .case-head h1 { letter-spacing: 0; line-height: 1.35; max-width:
 .list-items .l-date { font-size: 15px; color: var(--muted); padding-top: 3px; font-variant-numeric: tabular-nums; }
 .list-items h3 { font-size: 19px; font-weight: 500; margin-bottom: 2px; }
 .list-items .l-sub { color: var(--muted); margin-bottom: 10px; }
+.list-items .l-sub a { color: inherit; text-decoration: underline; text-decoration-color: #C9C5BC; }
+.list-items .l-sub a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .list-items .rich { font-size: 16px; color: var(--ink-2); max-width: 70ch; }
 .list-items .rich ul { margin: 0; padding-inline-start: 1.1em; }
 .list-items .rich li + li { margin-top: 4px; }
