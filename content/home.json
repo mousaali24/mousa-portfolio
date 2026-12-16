@@ -39,11 +39,11 @@
           {
             "date": "Jan 2026 – Now",
             "title": "Clinical Product Lead",
-            "subtitle": "Hippo Tech, Ann Arbor",
+            "subtitle": "Hippo Technologies, Inc",
+            "subtitleLink": "https://myhippo.life/",
             "text": "- Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback.\n- Usability testing of the AI checklist scored a mean adapted SUS of **90/100**, well above the benchmark average of 68.",
             "link": "/projects/hippo-clinical-dashboard/",
-            "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png",
-            "subtitleLink": "https://myhippo.life/"
+            "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
           {
             "date": "Nov 2021 – Aug 2025",
@@ -189,10 +189,10 @@
             "date": "يناير 2026 – الآن",
             "title": "قائد المنتج السريري",
             "subtitle": "Hippo Tech، آن آربر",
+            "subtitleLink": "https://myhippo.life/",
             "text": "- حوّلت لوحة معلومات ثابتة للأطباء إلى نموذج أولي تفاعلي لدعم القرار بالذكاء الاصطناعي للاستشارات التخصصية عن بُعد، بناءً على ملاحظات الأطباء.\n- حققت قائمة التحقق المدعومة بالذكاء الاصطناعي متوسط **90 من 100** في مقياس سهولة الاستخدام (SUS المعدّل)، متجاوزة المتوسط المرجعي البالغ 68.",
             "link": "/projects/hippo-clinical-dashboard/",
-            "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png",
-            "subtitleLink": "https://myhippo.life/"
+            "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
           {
             "date": "نوفمبر 2021 – أغسطس 2025",
