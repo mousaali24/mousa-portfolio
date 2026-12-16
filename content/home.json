@@ -19,7 +19,7 @@
       {
         "heading": "Projects",
         "count": 3,
-        "featuredOnly": true,
+        "featuredOnly": false,
         "showAllLink": true,
         "type": "projects"
       },
@@ -167,7 +167,7 @@
       {
         "heading": "المشاريع",
         "count": 3,
-        "featuredOnly": true,
+        "featuredOnly": false,
         "showAllLink": true,
         "type": "projects"
       },
