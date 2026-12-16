@@ -206,6 +206,7 @@ content:
                       - { name: text, label: Description, type: text }
                       - { name: link, label: Title link (optional; e.g. the project page), type: string }
                       - { name: image, label: Image (optional), type: image }
+                      - { name: image2, label: Second image (optional; shown under the first), type: image }
                       - { name: alt, label: Image description, type: string }
               - name: meta
                 label: Project facts (role, course, tools…)
