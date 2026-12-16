@@ -19,7 +19,7 @@
       {
         "heading": "Projects",
         "count": 3,
-        "featuredOnly": false,
+        "featuredOnly": true,
         "showAllLink": true,
         "type": "projects"
       },
@@ -40,7 +40,7 @@
             "date": "Jan 2026 – Now",
             "title": "Clinical Product Lead",
             "subtitle": "Hippo Tech, Ann Arbor",
-            "text": "- Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback.\n- Usability testing of the AI checklist scored a mean adapted SUS of **90/100**, well above the benchmark average of 68.",
+            "text": "Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback and usability testing.",
             "link": "/projects/hippo-clinical-dashboard/",
             "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
@@ -76,7 +76,7 @@
         "type": "list"
       },
       {
-        "heading": "Leadership and contributions",
+        "heading": "Leadership & Contributions",
         "anchor": "contributions",
         "layout": "cards",
         "items": [
@@ -119,7 +119,7 @@
         "type": "list"
       },
       {
-        "heading": "Education and certifications",
+        "heading": "Education & Certifications",
         "anchor": "education",
         "layout": "cards",
         "items": [
