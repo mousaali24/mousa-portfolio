@@ -1,7 +1,7 @@
 {
   "en": {
     "headline": "Health informatics and data analyst with a clinical background",
-    "bio": "Former respiratory therapist and VP of Respiratory Care in Saudi Arabia's Ministry of Defense hospitals. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working in Python, SQL and Tableau.",
+    "bio": "Former respiratory specialist and VP of the Respiratory Care Department at the Armed Forces Hospital, Ministry of Defense, Jazan, Saudi Arabia. Now completing a dual master's in Health Informatics and Data Analytics at the University of Michigan, working with Python, SQL, and Tableau.",
     "status": "Open to health data and informatics roles in the US and Saudi Arabia.",
     "highlights": [
       "MHI/MSI",
@@ -93,8 +93,8 @@
             "title": "Program Officer, Engaged Learning Leaders",
             "subtitle": "University of Michigan School of Information",
             "text": "Managing two client-based student project teams and serving as liaison with [Family Medicine at Michigan Medicine](https://www.uofmhealth.org/our-care/specialties-services/family-medicine) and [Vizcaya Museum and Gardens](https://vizcaya.org/).",
-            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png",
             "link": "https://www.si.umich.edu/host-student-project/project-opportunities/student-organization-engaged-learning-leaders-so-ell",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png",
             "image2": "/images/michigan-medicine-vizcaya.png"
           },
           {
@@ -102,8 +102,8 @@
             "title": "Vice President, Health Informatics Student Organization",
             "subtitle": "University of Michigan School of Information",
             "text": "Guiding MHI students on careers and internships; set up on-campus workshops with [HIMSS](https://www.himss.org/) to help students earn HIMSS certification.",
-            "image": "/images/screenshot-2026-12-16-at-01-07-10.png",
             "link": "https://maizepages.umich.edu/organization/hiso",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10.png",
             "image2": "/images/himss.png"
           },
           {
@@ -154,7 +154,7 @@
   },
   "ar": {
     "headline": "محلل بيانات ومعلوماتية صحية بخلفية سريرية",
-    "bio": "أخصائي علاج تنفسي سابق ونائب رئيس قسم الرعاية التنفسية في مستشفيات وزارة الدفاع بالمملكة العربية السعودية. أدرس حاليًا ماجستيرًا مزدوجًا في المعلوماتية الصحية وتحليل البيانات بجامعة ميشيغان، وأعمل بأدوات مثل Python و SQL و Tableau.",
+    "bio": "أخصائي علاج تنفسي سابق ونائب رئيس قسم الرعاية التنفسية في مستشفى القوات المسلحة بجازان بوزارة الدفاع بالمملكة العربية السعودية. أدرس حاليًا ماجستيرًا مزدوجًا في المعلوماتية الصحية وتحليل البيانات بجامعة ميشيغان، وأعمل بأدوات مثل Python و SQL و Tableau.",
     "status": "متاح لفرص البيانات والمعلوماتية الصحية في الولايات المتحدة والسعودية.",
     "highlights": [
       "MHI/MSI",
@@ -246,8 +246,8 @@
             "title": "مسؤول برنامج، قادة التعلم التطبيقي",
             "subtitle": "كلية المعلومات، جامعة ميشيغان",
             "text": "أدير فريقين طلابيين يعملان على مشاريع لعملاء، وأنسق مع [قسم طب الأسرة في Michigan Medicine](https://www.uofmhealth.org/our-care/specialties-services/family-medicine) و[متحف وحدائق فيزكايا](https://vizcaya.org/).",
-            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png",
             "link": "https://www.si.umich.edu/host-student-project/project-opportunities/student-organization-engaged-learning-leaders-so-ell",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png",
             "image2": "/images/michigan-medicine-vizcaya.png"
           },
           {
@@ -255,8 +255,8 @@
             "title": "نائب رئيس منظمة طلاب المعلوماتية الصحية",
             "subtitle": "كلية المعلومات، جامعة ميشيغان",
             "text": "أرشد الطلاب في المسار المهني والتدريب، وأسست ورش عمل مع [HIMSS](https://www.himss.org/) لمساعدة الطلاب على نيل شهادتها.",
-            "image": "/images/screenshot-2026-12-16-at-01-07-10-1.png",
             "link": "https://maizepages.umich.edu/organization/hiso",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10-1.png",
             "image2": "/images/himss.png"
           },
           {
