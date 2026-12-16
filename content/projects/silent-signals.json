@@ -1,8 +1,8 @@
 {
   "slug": "silent-signals",
-  "order": 5,
-  "featured": false,
+  "order": 3,
   "published": true,
+  "featured": false,
   "cover": "/images/silent-signals-cover.png",
   "en": {
     "title": "Silent Signals: a new way to watch every patient in the ED waiting room",
@@ -13,7 +13,6 @@
     "summary": "After triage, patients waiting for a bed get no continuous monitoring. I designed and pitched an original idea to close that gap: a risk score built from data the emergency department already collects. To test whether it was the best answer, I benchmarked it against three established alternatives.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "Role",
@@ -31,10 +30,10 @@
             "label": "Methods",
             "value": "Evidence review; comparison on cost, effectiveness, speed, equity and privacy"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "The gap",
@@ -44,17 +43,18 @@
             "heading": "Why current tools miss it",
             "body": "Sepsis prediction tools such as Duke's Sepsis Watch start only after admission and need lab results. Computer-vision monitoring needs patients to enroll and dedicated cameras. Low-acuity waiting patients fall between all of them."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "image",
         "image": "/images/silent-signals-problem.png",
         "alt": "ED patient journey: after triage the early warning score is never updated while patients wait, and deterioration can go unseen",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "highlight",
         "heading": "My idea: the Silent Signals Score",
+        "intro": "A predictive model that reuses signals the ED already generates, so every waiting patient is watched continuously without new hardware.",
         "items": [
           {
             "title": "What it reads",
@@ -69,16 +69,15 @@
             "text": "Amber and Red trigger standing orders and a bed pre-alert. The nurse keeps the final call, and every alert is documented for audit."
           }
         ],
-        "intro": "A predictive model that reuses signals the ED already generates, so every waiting patient is watched continuously without new hardware."
+        "type": "highlight"
       },
       {
-        "type": "image",
         "image": "/images/silent-signals-score.png",
         "alt": "How the Silent Signals Score works: check-in biometrics, phone engagement and triage vitals feed a predictive model that returns a green, yellow or red risk score every 30 minutes, each with a required nurse action",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "table",
         "heading": "How it compares with three established options",
         "rows": [
           {
@@ -96,10 +95,10 @@
             "text": "Extend CMS's emergency care timeliness measure. Reaches every hospital, but rulemaking takes years and can reward charting over care.",
             "value": "Slow, indirect"
           }
-        ]
+        ],
+        "type": "table"
       },
       {
-        "type": "highlight",
         "heading": "Why the Silent Signals Score is the best option",
         "items": [
           {
@@ -114,22 +113,23 @@
             "title": "Works with the others",
             "text": "Red alerts route to a waiting-room nurse, and its results could feed a future safety measure."
           }
-        ]
+        ],
+        "type": "highlight"
       },
       {
-        "type": "text",
         "heading": "The risk I am planning for",
-        "body": "The idea has the least evidence so far, and a real equity risk: older, low-vision, non-English-speaking or disabled patients may use a tablet slowly for reasons unrelated to illness. Before any scale-up, I would validate it separately by age, language and disability, with clear notice and consent for behavioral data."
+        "body": "The idea has the least evidence so far, and a real equity risk: older, low-vision, non-English-speaking or disabled patients may use a tablet slowly for reasons unrelated to illness. Before any scale-up, I would validate it separately by age, language and disability, with clear notice and consent for behavioral data.",
+        "type": "text"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "Ask me about this idea",
             "url": "mailto:mousaali@umich.edu",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   },
@@ -142,7 +142,6 @@
     "summary": "بعد الفرز، لا يحظى المرضى المنتظرون لسرير بأي مراقبة مستمرة. صممت فكرة مبتكرة وقدمتها لسد هذه الفجوة: مؤشر خطر مبني على بيانات يجمعها قسم الطوارئ أصلًا. ولأتحقق من أنها الحل الأفضل، قارنتها بثلاثة بدائل معروفة.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "الدور",
@@ -160,10 +159,10 @@
             "label": "المنهجية",
             "value": "مراجعة الأدلة، والمقارنة من حيث التكلفة والفعالية والسرعة والعدالة والخصوصية"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "الفجوة",
@@ -173,17 +172,18 @@
             "heading": "لماذا لا تلتقطها الأدوات الحالية",
             "body": "أدوات التنبؤ بالإنتان تبدأ بعد الدخول فقط وتحتاج إلى نتائج مخبرية، والمراقبة بالرؤية الحاسوبية تتطلب تسجيل المرضى وكاميرات مخصصة. ويقع المرضى منخفضو الحدة في غرفة الانتظار بين كل هذه الأدوات."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "image",
         "image": "/images/silent-signals-problem.png",
         "alt": "رحلة المريض في الطوارئ: بعد الفرز لا يُحدَّث مؤشر الإنذار المبكر أثناء الانتظار وقد يمر التدهور دون ملاحظة",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "highlight",
         "heading": "فكرتي: مؤشر الإشارات الصامتة",
+        "intro": "نموذج تنبؤي يعيد استخدام إشارات يولّدها قسم الطوارئ أصلًا، فيُراقَب كل مريض منتظر باستمرار دون أجهزة جديدة.",
         "items": [
           {
             "title": "ما يقرؤه",
@@ -198,16 +198,15 @@
             "text": "اللونان الأصفر والأحمر يفعّلان أوامر قائمة وتنبيهًا مسبقًا لحجز سرير. القرار الأخير للممرض، وكل تنبيه يوثَّق للمراجعة."
           }
         ],
-        "intro": "نموذج تنبؤي يعيد استخدام إشارات يولّدها قسم الطوارئ أصلًا، فيُراقَب كل مريض منتظر باستمرار دون أجهزة جديدة."
+        "type": "highlight"
       },
       {
-        "type": "image",
         "image": "/images/silent-signals-score.png",
         "alt": "كيف يعمل مؤشر الإشارات الصامتة: بيانات التسجيل وتفاعل الهاتف والعلامات الحيوية تدخل نموذجًا تنبؤيًا يعطي مؤشرًا أخضر أو أصفر أو أحمر كل 30 دقيقة مع إجراء مطلوب من الممرض",
-        "width": "wide"
+        "width": "wide",
+        "type": "image"
       },
       {
-        "type": "table",
         "heading": "مقارنته بثلاثة خيارات معروفة",
         "rows": [
           {
@@ -225,10 +224,10 @@
             "text": "توسيع مقياس CMS لتوقيت رعاية الطوارئ. يصل إلى كل مستشفى، لكن التشريع يستغرق سنوات وقد يكافئ التوثيق بدل الرعاية.",
             "value": "بطيء وغير مباشر"
           }
-        ]
+        ],
+        "type": "table"
       },
       {
-        "type": "highlight",
         "heading": "لماذا مؤشر الإشارات الصامتة هو الخيار الأفضل",
         "items": [
           {
@@ -243,22 +242,23 @@
             "title": "يتكامل مع غيره",
             "text": "الإنذارات الحمراء تذهب إلى ممرض غرفة الانتظار، ونتائجه قد تدعم مقياس سلامة مستقبليًا."
           }
-        ]
+        ],
+        "type": "highlight"
       },
       {
-        "type": "text",
         "heading": "الخطر الذي أستعد له",
-        "body": "أدلة الفكرة هي الأقل حتى الآن، وفيها خطر حقيقي على العدالة: كبار السن وضعاف البصر وغير الناطقين بالإنجليزية وذوو الإعاقة قد يستخدمون الجهاز ببطء لأسباب لا علاقة لها بالمرض. قبل أي توسع سأتحقق منها بشكل منفصل بحسب العمر واللغة والإعاقة، مع إشعار وموافقة واضحين على جمع البيانات السلوكية."
+        "body": "أدلة الفكرة هي الأقل حتى الآن، وفيها خطر حقيقي على العدالة: كبار السن وضعاف البصر وغير الناطقين بالإنجليزية وذوو الإعاقة قد يستخدمون الجهاز ببطء لأسباب لا علاقة لها بالمرض. قبل أي توسع سأتحقق منها بشكل منفصل بحسب العمر واللغة والإعاقة، مع إشعار وموافقة واضحين على جمع البيانات السلوكية.",
+        "type": "text"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "اسألني عن هذه الفكرة",
             "url": "mailto:mousaali@umich.edu",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   }
