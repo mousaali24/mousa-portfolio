@@ -1,8 +1,8 @@
 {
   "slug": "overcome",
-  "order": 3,
-  "featured": true,
+  "order": 4,
   "published": true,
+  "featured": true,
   "cover": "/images/overcome-cover.jpg",
   "en": {
     "title": "Overcome: turning the 30 minutes after a meal into a walk",
@@ -13,7 +13,6 @@
     "summary": "A mobile app concept for adults with prediabetes. Light movement within 30 minutes of eating helps steady blood sugar, so Overcome gives people an immediate, friendly reason to get up after each meal.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "Role",
@@ -31,10 +30,10 @@
             "label": "Tools",
             "value": "Figma, user-centered agile development"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "The problem",
@@ -44,10 +43,10 @@
             "heading": "The idea",
             "body": "Tie movement to a cue people already have, the meal. Logging a meal opens a 30-minute window, and walking inside it feeds a virtual pet, counts toward a group goal and unlocks rewards."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "gallery",
         "heading": "Four features",
         "items": [
           {
@@ -74,10 +73,10 @@
             "title": "Walking parties",
             "text": "Friends pool their minutes toward one shared weekly goal and earn stickers and pet supplies together."
           }
-        ]
+        ],
+        "type": "gallery"
       },
       {
-        "type": "highlight",
         "heading": "Two design decisions",
         "items": [
           {
@@ -88,22 +87,23 @@
             "title": "One group challenge at a time",
             "text": "Several challenges motivate very active users but overwhelm people with lower fitness, who are our main audience. A single shared goal keeps social accountability supportive, and completion stays anonymous."
           }
-        ]
+        ],
+        "type": "highlight"
       },
       {
-        "type": "text",
         "heading": "What I learned and what comes next",
-        "body": "Habits stick when they ride on cues people already have, and rewards, achievable goals and gentle social accountability keep them going. The next step is testing with people at risk of prediabetes to see whether the goals, pet rewards and group challenges feel motivating and achievable."
+        "body": "Habits stick when they ride on cues people already have, and rewards, achievable goals and gentle social accountability keep them going. The next step is testing with people at risk of prediabetes to see whether the goals, pet rewards and group challenges feel motivating and achievable.",
+        "type": "text"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "View the Figma prototype",
             "url": "https://www.figma.com/design/PSV7dxV1hJqPw4yCcHfZh4/SI-684-Overcome-App?node-id=4637-2865",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   },
@@ -116,7 +116,6 @@
     "summary": "فكرة تطبيق جوال للبالغين المصابين بمقدمات السكري. الحركة الخفيفة خلال ثلاثين دقيقة من الأكل تساعد على استقرار سكر الدم، لذا يمنح التطبيق المستخدم سببًا فوريًا ولطيفًا للنهوض بعد كل وجبة.",
     "sections": [
       {
-        "type": "meta",
         "items": [
           {
             "label": "الدور",
@@ -134,10 +133,10 @@
             "label": "الأدوات",
             "value": "Figma، التطوير الرشيق المتمحور حول المستخدم"
           }
-        ]
+        ],
+        "type": "meta"
       },
       {
-        "type": "columns",
         "items": [
           {
             "heading": "المشكلة",
@@ -147,10 +146,10 @@
             "heading": "الفكرة",
             "body": "ربط الحركة بإشارة موجودة أصلًا في يوم المستخدم: الوجبة. تسجيل الوجبة يفتح نافذة مدتها ثلاثون دقيقة، والمشي خلالها يغذّي حيوانًا افتراضيًا ويُحتسب ضمن هدف جماعي ويفتح مكافآت."
           }
-        ]
+        ],
+        "type": "columns"
       },
       {
-        "type": "gallery",
         "heading": "أربع ميزات",
         "items": [
           {
@@ -177,10 +176,10 @@
             "title": "مجموعات المشي",
             "text": "يجمع الأصدقاء دقائقهم نحو هدف أسبوعي مشترك واحد، ويكسبون معًا ملصقات ومستلزمات للحيوان."
           }
-        ]
+        ],
+        "type": "gallery"
       },
       {
-        "type": "highlight",
         "heading": "قراران في التصميم",
         "items": [
           {
@@ -191,22 +190,23 @@
             "title": "تحدٍّ جماعي واحد في كل مرة",
             "text": "التحديات المتعددة تحفّز النشطين جدًا لكنها تُرهق ذوي اللياقة الأقل، وهم جمهورنا الأساسي. الهدف المشترك الواحد يُبقي المساءلة الاجتماعية داعمة، ويبقى الإنجاز مجهول الهوية."
           }
-        ]
+        ],
+        "type": "highlight"
       },
       {
-        "type": "text",
         "heading": "ما تعلمته والخطوة التالية",
-        "body": "تترسّخ العادات حين ترتبط بإشارات موجودة أصلًا، وتستمر بالمكافآت والأهداف الممكنة والمساءلة الاجتماعية اللطيفة. الخطوة التالية اختبار التطبيق مع أشخاص معرّضين لمقدمات السكري، لمعرفة ما إذا كانت الأهداف ومكافآت الحيوان والتحديات الجماعية محفّزة وقابلة للتحقيق."
+        "body": "تترسّخ العادات حين ترتبط بإشارات موجودة أصلًا، وتستمر بالمكافآت والأهداف الممكنة والمساءلة الاجتماعية اللطيفة. الخطوة التالية اختبار التطبيق مع أشخاص معرّضين لمقدمات السكري، لمعرفة ما إذا كانت الأهداف ومكافآت الحيوان والتحديات الجماعية محفّزة وقابلة للتحقيق.",
+        "type": "text"
       },
       {
-        "type": "buttons",
         "items": [
           {
             "label": "عرض النموذج الأولي على Figma",
             "url": "https://www.figma.com/design/PSV7dxV1hJqPw4yCcHfZh4/SI-684-Overcome-App?node-id=4637-2865",
             "style": "primary"
           }
-        ]
+        ],
+        "type": "buttons"
       }
     ]
   }
