@@ -29,6 +29,14 @@
         "layout": "timeline",
         "items": [
           {
+            "date": "Jul 2026 – Now",
+            "title": "Student Experience Navigator",
+            "subtitle": "Student Life, University of Michigan School of Information",
+            "subtitleLink": "https://www.si.umich.edu/student-life/about-student-experience/about-student-life-team",
+            "text": "- Raised the Student Life newsletter's click rate from 8% to 48% by tailoring its content to what students need.\n- Facilitate the [Inclusive Leaders](https://www.si.umich.edu/student-life/about-student-experience/inclusive-leaders-information) program for UMSI students.",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png"
+          },
+          {
             "date": "May 2026 – Now",
             "title": "Research Assistant, Data Analyst",
             "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
@@ -181,6 +189,14 @@
         "anchor": "experience",
         "layout": "timeline",
         "items": [
+          {
+            "date": "يوليو 2026 – الآن",
+            "title": "مرشد تجربة الطلاب",
+            "subtitle": "الحياة الطلابية، كلية المعلومات بجامعة ميشيغان",
+            "subtitleLink": "https://www.si.umich.edu/student-life/about-student-experience/about-student-life-team",
+            "text": "- رفعت نسبة النقر في النشرة الإخبارية للحياة الطلابية من 8% إلى 48% بتكييف محتواها مع احتياجات الطلاب.\n- أيسّر برنامج [القادة الشاملون (Inclusive Leaders)](https://www.si.umich.edu/student-life/about-student-experience/inclusive-leaders-information) لطلاب الكلية.",
+            "image": "/images/screenshot-2026-12-16-at-01-07-10-2.png"
+          },
           {
             "date": "مايو 2026 – الآن",
             "title": "مساعد باحث، محلل بيانات",
