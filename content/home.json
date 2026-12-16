@@ -32,7 +32,7 @@
             "date": "May 2026 – Now",
             "title": "Research Assistant, Data Analyst",
             "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
-            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck.",
+            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck.\n- Co-developed, with a team of eight under Dr. Amy Cohn, a data-driven overbooking protocol, calculator and probability model to recover pediatric surgical slots lost to last-minute cancellations.",
             "link": "https://cheps.engin.umich.edu/current-projects/",
             "image": "/images/screenshot-2026-12-15-at-23-35-02.png"
           },
@@ -181,7 +181,7 @@
             "date": "مايو 2026 – الآن",
             "title": "مساعد باحث، محلل بيانات",
             "subtitle": "مركز هندسة الرعاية الصحية وسلامة المرضى، جامعة ميشيغان",
-            "text": "- حللت أكثر من 14,700 حالة جراحية للأطفال لقياس نسبة إلغاء بين 16 و18% وأسبابها، ودعمت استراتيجية حجز زائد عُرضت على قسم الأنف والأذن والحنجرة للأطفال في Michigan Medicine.\n- خفّضت زمن تشغيل محاكاة الجدولة بنسبة 96% (من نحو 66 دقيقة إلى أقل من 3) بإزالة اختناق في قاعدة البيانات.",
+            "text": "- حللت أكثر من 14,700 حالة جراحية للأطفال لقياس نسبة إلغاء بين 16 و18% وأسبابها، ودعمت استراتيجية حجز زائد عُرضت على قسم الأنف والأذن والحنجرة للأطفال في Michigan Medicine.\n- خفّضت زمن تشغيل محاكاة الجدولة بنسبة 96% (من نحو 66 دقيقة إلى أقل من 3) بإزالة اختناق في قاعدة البيانات.\n- شاركت ضمن فريق من ثمانية أعضاء بإشراف د. إيمي كوهن في تطوير بروتوكول للحجز الإضافي مبني على البيانات، مع حاسبة ونموذج احتمالي، لاستعادة مواعيد العمليات الجراحية للأطفال التي تُفقد بسبب الإلغاء في اللحظة الأخيرة.",
             "link": "https://cheps.engin.umich.edu/current-projects/",
             "image": "/images/screenshot-2026-12-15-at-23-35-02.png"
           },
