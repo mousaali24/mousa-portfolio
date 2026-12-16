@@ -46,7 +46,7 @@ content:
         type: file
         options:
           media: files
-      - { name: calendly, label: "Booking link (Google Calendar appointment page)", type: string }
+      - { name: calendly, label: Booking link (Calendly), type: string }
       - { name: linkedin, label: LinkedIn URL, type: string }
       - { name: github, label: GitHub URL, type: string }
       - name: contactHeading
