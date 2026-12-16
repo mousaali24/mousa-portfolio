@@ -30,6 +30,10 @@
           {
             "label": "Methods",
             "value": "Physician interviews, usability testing, iterative prototyping"
+          },
+          {
+            "label": "Usability",
+            "value": "Mean adapted SUS 90/100"
           }
         ]
       },
@@ -82,7 +86,7 @@
         "items": [
           {
             "heading": "What testing showed",
-            "body": "Physicians found the design organized and saw the checklist as a cognitive aid rather than a directive. They differed on whether it should be visible from the start, so the next version makes it collapsible and physician-controlled."
+            "body": "Physicians found the design organized and saw the checklist as a cognitive aid rather than a directive. They differed on whether it should be visible from the start, so the next version makes it collapsible and physician-controlled. Usability testing of the AI checklist gave a mean adapted System Usability Scale (SUS) score of **90/100**; 68 is the usual average."
           },
           {
             "heading": "What comes next",
@@ -128,6 +132,10 @@
           {
             "label": "المنهجية",
             "value": "مقابلات مع أطباء، واختبار قابلية الاستخدام، ونماذج أولية متكررة"
+          },
+          {
+            "label": "سهولة الاستخدام",
+            "value": "متوسط SUS المعدّل 90 من 100"
           }
         ]
       },
@@ -180,7 +188,7 @@
         "items": [
           {
             "heading": "ما أظهره الاختبار",
-            "body": "رأى الأطباء التصميم منظمًا، واعتبروا قائمة التحقق أداة مساعدة للتفكير لا أوامر. واختلفوا في ظهورها منذ البداية، لذا تجعلها النسخة التالية قابلة للطي وتحت تحكم الطبيب."
+            "body": "رأى الأطباء التصميم منظمًا، واعتبروا قائمة التحقق أداة مساعدة للتفكير لا أوامر. واختلفوا في ظهورها منذ البداية، لذا تجعلها النسخة التالية قابلة للطي وتحت تحكم الطبيب. وحققت قائمة التحقق المدعومة بالذكاء الاصطناعي متوسط **90 من 100** في مقياس سهولة استخدام النظام (SUS المعدّل)، علمًا بأن المتوسط المعتاد هو 68."
           },
           {
             "heading": "الخطوة التالية",
