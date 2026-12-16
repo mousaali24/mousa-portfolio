@@ -49,7 +49,7 @@ const arPath = href('ar', altPath);
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href={href(lang, '/')}><span class="brand-name">{name}</span>{creds.length > 0 && <span class="brand-creds"><span class="brand-sep">{lang === 'ar' ? '، ' : ', '}</span><bdi dir="ltr">{creds.join(', ')}</bdi></span>}</a>
-        {site.photo && <span class="header-avatar" aria-hidden="true"><img src={site.photo} alt="" width="38" height="38" /></span>}
+        {site.photo && <a class="header-avatar" href={href(lang, '/')} aria-label={lang === 'ar' ? `${name}، الصفحة الرئيسية` : `${name}, home`} tabindex="-1"><img src={site.photo} alt="" width="38" height="38" /></a>}
         <nav class="nav" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Main'}>
           <a href={href(lang, '/projects/')}>{t.projects}</a>
           <a href={href(lang, '/') + '#experience'}>{t.experience}</a>
@@ -157,7 +157,7 @@ const arPath = href('ar', altPath);
         var slot = document.querySelector('.header-avatar');
         if (!slot) return;
         // Pages without the hero photo (projects, case studies): the photo just sits in the bar.
-        if (!photo) { slot.classList.add('on'); return; }
+        if (!photo) { slot.classList.add('on'); slot.removeAttribute('tabindex'); return; }
         var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var base = null;
         function measure() {
@@ -184,6 +184,7 @@ const arPath = href('ar', altPath);
           var docked = q >= 1;
           photo.style.visibility = docked ? 'hidden' : '';
           slot.classList.toggle('on', docked);
+          if (docked) slot.removeAttribute('tabindex'); else slot.setAttribute('tabindex', '-1');
         }
         function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
         function reset() { measure(); update(); }
