@@ -155,7 +155,9 @@ const arPath = href('ar', altPath);
       (function () {
         var photo = document.querySelector('.hero-photo');
         var slot = document.querySelector('.header-avatar');
-        if (!photo || !slot) return;
+        if (!slot) return;
+        // Pages without the hero photo (projects, case studies): the photo just sits in the bar.
+        if (!photo) { slot.classList.add('on'); return; }
         var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var base = null;
         function measure() {
