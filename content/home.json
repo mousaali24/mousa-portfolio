@@ -152,8 +152,8 @@
           {
             "date": "2019 – 2026",
             "title": "Certifications",
-            "subtitle": "PMP (PMI, 2023) · PMI-CPMAI (PMI, 2026) · RRT (SCFHS, 2019) · RRT-NPS (NBRC, 2020)",
-            "image": "/images/screenshot-2026-12-16-at-00-40-50.png"
+            "image": "/images/screenshot-2026-12-16-at-00-40-50.png",
+            "text": "- PMI-CPMAI (PMI, 2026)\n- PMP (PMI, 2023)\n- RRT-NPS (NBRC, 2020)\n- RRT (SCFHS, 2019)"
           }
         ],
         "type": "list"
@@ -313,8 +313,8 @@
           {
             "date": "2019 – 2026",
             "title": "الشهادات المهنية",
-            "subtitle": "PMP (PMI، 2023) · PMI-CPMAI (PMI، 2026) · RRT (الهيئة السعودية للتخصصات الصحية، 2019) · RRT-NPS (NBRC، 2020)",
-            "image": "/images/screenshot-2026-12-16-at-00-40-50.png"
+            "image": "/images/screenshot-2026-12-16-at-00-40-50.png",
+            "text": "- شهادة PMI-CPMAI من PMI، عام 2026\n- شهادة PMP من PMI، عام 2023\n- شهادة RRT-NPS من NBRC، عام 2020\n- شهادة RRT من الهيئة السعودية للتخصصات الصحية، عام 2019"
           }
         ],
         "type": "list"
