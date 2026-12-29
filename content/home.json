@@ -38,26 +38,26 @@
           },
           {
             "date": "May 2026 – Now",
-            "title": "Research Assistant, Data Analyst",
+            "title": "Research Assistant (Data Analyst)",
             "subtitle": "Center for Healthcare Engineering and Patient Safety, University of Michigan",
-            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Cut a scheduling simulation's runtime by 96% (about 66 minutes to under 3) by removing a database bottleneck.\n- Co-developed, with a team of eight under Dr. Amy Cohn, a data-driven overbooking protocol, calculator and probability model to recover pediatric surgical slots lost to last-minute cancellations.",
+            "text": "- Analyzed 14,700+ pediatric surgical cases in Python and SQL to quantify a 16–18% cancellation rate and its drivers, informing an overbooking strategy presented to Michigan Medicine Pediatric Otolaryngology.\n- Co-developed, with a team of eight, an overbooking protocol, calculator, and probability model to recover surgical slots lost to last-minute cancellations.\n- Contributed to the SimuCore+ simulation team, whose work cut runtime 96% (from ~66 to under 3 minutes).",
             "link": "https://cheps.engin.umich.edu/current-projects/",
             "image": "/images/screenshot-2026-12-15-at-23-35-02.png"
           },
           {
             "date": "Jan 2026 – Now",
             "title": "Clinical Product Lead",
-            "subtitle": "Hippo Technologies, Inc",
+            "subtitle": "Hippo Technologies, Inc, Ann Arbor, MI",
             "subtitleLink": "https://myhippo.life/",
-            "text": "- Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback.\n- Usability testing of the AI checklist scored a mean adapted SUS of **90/100**, well above the benchmark average of 68.",
+            "text": "- Turned a static physician dashboard into an interactive, AI-assisted decision-support prototype for remote specialist consultations, shaped by physician feedback.\n- AI checklist usability testing (12 participants) scored a mean adapted SUS of **90/100**, above the benchmark of 68.",
             "link": "/projects/hippo-clinical-dashboard/",
             "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
           {
             "date": "Nov 2021 – Aug 2025",
-            "title": "Respiratory Specialist and Project Manager",
-            "subtitle": "Armed Forces Hospital, Ministry of Defense, Saudi Arabia",
-            "text": "- As VP of Respiratory Care, led CBAHI-aligned quality projects that improved accreditation scores 15% and cut documentation time 30%.\n- Cerner EHR super-user, training staff across adult critical care and PICU.",
+            "title": "Vice President of Respiratory Care; Respiratory Specialist & Project Manager",
+            "subtitle": "Armed Forces Hospital, Ministry of Defense, Jazan, Saudi Arabia",
+            "text": "- Managed the respiratory department’s CBAHI-aligned quality projects and reported KPIs to hospital leadership, helping raise the hospital’s overall accreditation score from **84% to 96%**.\n- Cut respiratory clinicians’ documentation time **50%** (1 hour to ~30 minutes per patient) with a customized template.\n- Designed and delivered PMBOK-aligned project management training to 40+ healthcare leaders. Contributed to the General Directorate of Health Services’ training center initiative, which in 2025 ran 32 programs for 1,300+ staff with 95%+ trainee satisfaction; formally thanked by the Training Center Supervisor.\n- Led the Respiratory Care Symposium 2024 (80+ attendees, five professions), which produced three new quality improvement projects on patient safety and care transitions.",
             "image": "/images/screenshot-2026-12-16-at-00-14-38.png"
           },
           {
@@ -199,26 +199,26 @@
           },
           {
             "date": "مايو 2026 – الآن",
-            "title": "مساعد باحث، محلل بيانات",
+            "title": "مساعد باحث (محلل بيانات)",
             "subtitle": "مركز هندسة الرعاية الصحية وسلامة المرضى، جامعة ميشيغان",
-            "text": "- حللت أكثر من 14,700 حالة جراحية للأطفال لقياس نسبة إلغاء بين 16 و18% وأسبابها، ودعمت استراتيجية حجز زائد عُرضت على قسم الأنف والأذن والحنجرة للأطفال في Michigan Medicine.\n- خفّضت زمن تشغيل محاكاة الجدولة بنسبة 96% (من نحو 66 دقيقة إلى أقل من 3) بإزالة اختناق في قاعدة البيانات.\n- شاركت ضمن فريق من ثمانية أعضاء بإشراف د. إيمي كوهن في تطوير بروتوكول للحجز الإضافي مبني على البيانات، مع حاسبة ونموذج احتمالي، لاستعادة مواعيد العمليات الجراحية للأطفال التي تُفقد بسبب الإلغاء في اللحظة الأخيرة.",
+            "text": "- حللت أكثر من 14,700 حالة جراحية للأطفال باستخدام Python و SQL لقياس نسبة إلغاء بلغت 16–18% وأسبابها، ما أسهم في استراتيجية حجز إضافي قُدّمت لقسم أنف وأذن وحنجرة الأطفال في Michigan Medicine.\n- شاركت ضمن فريق من ثمانية أعضاء في تطوير بروتوكول للحجز الإضافي مع حاسبة ونموذج احتمالي، لاستعادة مواعيد العمليات التي تُفقد بسبب الإلغاء في اللحظة الأخيرة.\n- أسهمت في فريق محاكاة SimuCore+ الذي خفّض زمن التشغيل بنسبة 96% (من نحو 66 دقيقة إلى أقل من 3 دقائق).",
             "link": "https://cheps.engin.umich.edu/current-projects/",
             "image": "/images/screenshot-2026-12-15-at-23-35-02.png"
           },
           {
             "date": "يناير 2026 – الآن",
             "title": "قائد المنتج السريري",
-            "subtitle": "Hippo Tech، آن آربر",
+            "subtitle": "Hippo Technologies, Inc، آن آربر، ميشيغان",
             "subtitleLink": "https://myhippo.life/",
-            "text": "- حوّلت لوحة معلومات ثابتة للأطباء إلى نموذج أولي تفاعلي لدعم القرار بالذكاء الاصطناعي للاستشارات التخصصية عن بُعد، بناءً على ملاحظات الأطباء.\n- حققت قائمة التحقق المدعومة بالذكاء الاصطناعي متوسط **90 من 100** في مقياس سهولة الاستخدام (SUS المعدّل)، متجاوزة المتوسط المرجعي البالغ 68.",
+            "text": "- حوّلت لوحة معلومات ثابتة للأطباء إلى نموذج أولي تفاعلي لدعم القرار بالذكاء الاصطناعي للاستشارات التخصصية عن بُعد، بناءً على ملاحظات الأطباء.\n- حققت قائمة التحقق المدعومة بالذكاء الاصطناعي في اختبار سهولة الاستخدام (12 مشاركًا) متوسط **90 من 100** في مقياس SUS المعدّل، متجاوزة المتوسط المرجعي البالغ 68.",
             "link": "/projects/hippo-clinical-dashboard/",
             "image": "/images/hippo-full-color-logo-with-wordmark-black-250-1.png"
           },
           {
             "date": "نوفمبر 2021 – أغسطس 2025",
-            "title": "أخصائي علاج تنفسي ومدير مشاريع",
-            "subtitle": "مستشفى القوات المسلحة، وزارة الدفاع، المملكة العربية السعودية",
-            "text": "- بصفتي نائب رئيس قسم الرعاية التنفسية، قدت مشاريع جودة متوافقة مع معايير سباهي رفعت درجات الاعتماد 15% وخفّضت وقت التوثيق 30%.\n- مستخدم خبير لنظام Cerner، ودرّبت الكوادر في العناية المركزة للكبار والأطفال.",
+            "title": "نائب رئيس قسم الرعاية التنفسية؛ أخصائي علاج تنفسي ومدير مشاريع",
+            "subtitle": "مستشفى القوات المسلحة، وزارة الدفاع، جازان، المملكة العربية السعودية",
+            "text": "- أدرت مشاريع الجودة في قسم الرعاية التنفسية وفق معايير سباهي (CBAHI)، ورفعت مؤشرات الأداء إلى إدارة المستشفى، وأسهمت في رفع درجة اعتماد المستشفى الإجمالية من **84% إلى 96%**.\n- خفّضت وقت التوثيق لأخصائيي العلاج التنفسي بنسبة **50%** (من ساعة إلى نحو 30 دقيقة لكل مريض) بنموذج توثيق مخصص.\n- صممت وقدمت تدريبًا في إدارة المشاريع وفق دليل PMBOK لأكثر من 40 قياديًا صحيًا، وأسهمت في مبادرة مركز التدريب بالإدارة العامة للخدمات الصحية التي نفّذت عام 2025 عدد 32 برنامجًا لأكثر من 1300 موظف بنسبة رضا تجاوزت 95%، وتلقيت خطاب شكر من مشرف مركز التدريب.\n- قدت ملتقى الرعاية التنفسية 2024 (أكثر من 80 مشاركًا من خمس تخصصات)، الذي نتج عنه ثلاثة مشاريع جديدة لتحسين الجودة في سلامة المرضى وانتقال الرعاية.",
             "image": "/images/screenshot-2026-12-16-at-00-14-38.png"
           },
           {
